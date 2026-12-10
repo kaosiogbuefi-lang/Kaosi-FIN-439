@@ -37,7 +37,7 @@ The calculation uses matching denominator conventions for both covariance and va
 | Beta | 0.4372999 |
 | Regression R-squared | 0.1456741 |
 
-The deterministic source-to-output utility is `Capstone/research/build_price_dataset.py`. Its results file is `Capstone/data/processed/mcd-beta-monthly-results.json`.
+The deterministic source-to-output utility is `research/build_price_dataset.py`. Its results file is `data/processed/mcd-beta-monthly-results.json`.
 
 ## Interpretation and limitations
 

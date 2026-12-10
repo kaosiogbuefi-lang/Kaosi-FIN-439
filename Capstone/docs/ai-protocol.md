@@ -24,4 +24,4 @@ Preferred access is Purdue GenAI Studio's documented OpenAI-compatible chat-comp
 
 If API access fails, build the exact prompt with `build_filing_prompt`, paste it into an approved manual interface using only the same supplied filing, and save the exact prompt, pasted response, validator result, and human disposition with `preserve_manual_fallback`. A manual record is not applied until the same validation and approval path succeeds.
 
-`output/ai-development-evidence.json` is explicitly a synthetic test fixture. It is not a successful API call, actual AI research finding, or committee approval.
+Synthetic AI fixtures are retained only in the ordinary test suite. They are not successful API calls, actual AI research findings, or committee approvals.
