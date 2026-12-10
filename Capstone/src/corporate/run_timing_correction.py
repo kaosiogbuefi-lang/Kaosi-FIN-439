@@ -126,7 +126,7 @@ def main() -> None:
             "output/ai-actual-interaction-2026-12-08.json",
             "output/ai-corrective-interaction-2026-12-08.json",
             "output/ai-proposal-review-and-correction-2026-12-09.json",
-            "docs/locked-changed-input-record.md",
+            "docs/locked-changed-input-record-2026-12-10.md",
         ],
         "before": summary(previous_corporate, previous_integration),
         "after": summary(corporate, integration),

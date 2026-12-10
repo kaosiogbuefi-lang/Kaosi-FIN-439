@@ -5,8 +5,9 @@ provided.  It evaluates one *hypothetical* MCD market-price sensitivity as an
 end-to-end cross-component test; it does not replace the observed October 29,
 2026 closing price in the research record.
 
-Prepared before execution.  See ``docs/locked-changed-input-record.md`` for
-the immutable pre-run prediction and pass/fail criteria.
+Prepared before execution. The superseded market-price record remains in Git
+history; the current published locked record is
+``docs/locked-changed-input-record-2026-12-10.md``.
 """
 
 from __future__ import annotations

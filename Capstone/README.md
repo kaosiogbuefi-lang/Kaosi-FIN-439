@@ -90,6 +90,6 @@ python Capstone/src/run_development_validation.py
 
 The manually verified working terminal run passed 49 tests with zero failures, errors, or skips. Detailed evidence is in [`output/runtime-test-results-2026-12-10.txt`](output/runtime-test-results-2026-12-10.txt) and [`output/runtime-verification-2026-12-10.md`](output/runtime-verification-2026-12-10.md). The official locked changed-input validation remains pending and is not represented as completed.
 
-The frozen baseline and checksums are [`output/frozen-financial-baseline.json`](output/frozen-financial-baseline.json) and [`output/baseline-file-checksums.json`](output/baseline-file-checksums.json). The AI protocol is [`docs/ai-protocol.md`](docs/ai-protocol.md), and the locked-test record is [`docs/locked-changed-input-record.md`](docs/locked-changed-input-record.md).
+The frozen baseline and checksums are [`output/frozen-financial-baseline.json`](output/frozen-financial-baseline.json) and [`output/baseline-file-checksums.json`](output/baseline-file-checksums.json). The AI protocol is [`docs/ai-protocol.md`](docs/ai-protocol.md), and the locked-test record is [`docs/locked-changed-input-record-2026-12-10.md`](docs/locked-changed-input-record-2026-12-10.md).
 
 > **Educational use only.** This application is a course capstone and not investment advice or a substitute for professional financial, legal, or accounting judgment.
