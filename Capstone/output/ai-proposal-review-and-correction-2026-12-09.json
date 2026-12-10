@@ -1,0 +1,1093 @@
+{
+  "classification": "user_authorized_ai_assisted_analyst_downside_stress_not_locked_changed_input_test",
+  "timestamp_utc": "2026-12-09T05:42:46.900147+00:00",
+  "preserved_actual_ai_records": [
+    "output\\ai-actual-interaction-2026-12-08.json",
+    "output\\ai-corrective-interaction-2026-12-08.json"
+  ],
+  "original_ai_proposal_disposition": {
+    "status": "rejected_as_filing_supported_assumption",
+    "proposal_value": 0.44,
+    "reason": "Qualitative mid-to-high-40% guidance does not substantiate an exact 44% management-supported forecast. The original raw response and deterministic technical validation are preserved unchanged in the referenced record."
+  },
+  "correction": {
+    "reviewer": "user-authorized correction instruction",
+    "rationale": "A one-percentage-point reduction from the 45% conservative operating margin tests operating-profitability risk and its effect on intrinsic value and portfolio eligibility. It is not management guidance or a filing-supported exact forecast.",
+    "directly_supported_fact": "The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.",
+    "analyst_defined_stress_scenario": true,
+    "affected_assumption": "operating_margin_year_1",
+    "current_assumption": 0.45,
+    "proposed_value": 0.44,
+    "units": "percent_of_revenue",
+    "source_id": "SEC-10Q-2026Q2",
+    "years_two_to_five": "unchanged"
+  },
+  "correction_validation": {
+    "valid": true,
+    "status": "prepared_not_applied",
+    "errors": [],
+    "correction": {
+      "reviewer": "user-authorized correction instruction",
+      "rationale": "A one-percentage-point reduction from the 45% conservative operating margin tests operating-profitability risk and its effect on intrinsic value and portfolio eligibility. It is not management guidance or a filing-supported exact forecast.",
+      "directly_supported_fact": "The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.",
+      "analyst_defined_stress_scenario": true,
+      "affected_assumption": "operating_margin_year_1",
+      "current_assumption": 0.45,
+      "proposed_value": 0.44,
+      "units": "percent_of_revenue",
+      "source_id": "SEC-10Q-2026Q2",
+      "years_two_to_five": "unchanged"
+    }
+  },
+  "authorization": {
+    "status": "user_authorized_analyst_stress",
+    "actor": "user",
+    "authorization_basis": "User instruction authorizing an AI-assisted analyst-defined downside stress scenario; not an independent human review or filing-supported forecast.",
+    "timestamp_utc": "2026-12-09T05:42:46.774418+00:00"
+  },
+  "baseline": {
+    "decision_scenario": "conservative",
+    "year_one_operating_margin": 0.45,
+    "years_two_to_five_operating_margins": [
+      0.45,
+      0.45,
+      0.45,
+      0.45
+    ],
+    "fcff_by_year_usd_millions": [
+      {
+        "year": 2026,
+        "fcff": 7411.668550000001
+      },
+      {
+        "year": 2027,
+        "fcff": 7586.111514210322
+      },
+      {
+        "year": 2028,
+        "fcff": 8020.867654499168
+      },
+      {
+        "year": 2029,
+        "fcff": 8444.977435876255
+      },
+      {
+        "year": 2030,
+        "fcff": 8860.62986097906
+      }
+    ],
+    "intrinsic_value_per_share": 228.06735208335508,
+    "margin_of_safety": -0.12852627808793782,
+    "corporate_eligibility": "insufficient_evidence",
+    "permitted_mcd_allocation": 0.0,
+    "financial_action": {
+      "action": "defer MCD satellite",
+      "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+    },
+    "system_recommendation": {
+      "status": "revise",
+      "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+    }
+  },
+  "authorized_analyst_stress": {
+    "decision_scenario": "ai_validated_conservative",
+    "year_one_operating_margin": 0.44,
+    "years_two_to_five_operating_margins": [
+      0.45,
+      0.45,
+      0.45,
+      0.45
+    ],
+    "fcff_by_year_usd_millions": [
+      {
+        "year": 2026,
+        "fcff": 7195.674459999999
+      },
+      {
+        "year": 2027,
+        "fcff": 7586.111514210322
+      },
+      {
+        "year": 2028,
+        "fcff": 8020.867654499168
+      },
+      {
+        "year": 2029,
+        "fcff": 8444.977435876255
+      },
+      {
+        "year": 2030,
+        "fcff": 8860.62986097906
+      }
+    ],
+    "intrinsic_value_per_share": 227.77955671428668,
+    "margin_of_safety": -0.1299521507228253,
+    "corporate_eligibility": "insufficient_evidence",
+    "permitted_mcd_allocation": 0.0,
+    "financial_action": {
+      "action": "defer MCD satellite",
+      "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+    },
+    "system_recommendation": {
+      "status": "revise",
+      "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+    }
+  },
+  "recalculation": {
+    "applied": true,
+    "adjustment": {
+      "affected_assumption": "operating_margin_year_1",
+      "current_assumption": 0.45,
+      "proposed_value": 0.44,
+      "units": "percent_of_revenue",
+      "target_scenario": "conservative",
+      "source_id": "SEC-10Q-2026Q2",
+      "human_approval": {
+        "status": "user_authorized_analyst_stress",
+        "actor": "user",
+        "authorization_basis": "User instruction authorizing an AI-assisted analyst-defined downside stress scenario; not an independent human review or filing-supported forecast.",
+        "timestamp_utc": "2026-12-09T05:42:46.774418+00:00"
+      },
+      "scenario_classification": "user_authorized_ai_assisted_analyst_downside_stress"
+    },
+    "corporate": {
+      "component": "corporate_fcff",
+      "decision_cutoff": "2026-10-29",
+      "decision_grade": false,
+      "evidence_status": "provisional_with_blockers",
+      "evidence_blockers": [
+        "707.641531M is a June 30 point-in-time common-share proxy, not an exact October 29 fully diluted share count.",
+        "4.05% is a historical accounting cost-of-debt proxy, not a forward marginal borrowing cost.",
+        "$38.3B debt fair value is from June 30 and is stale relative to the October 29 decision date.",
+        "Lease and non-operating-asset bridge scope remains an explicit research limitation."
+      ],
+      "historical_inputs": {
+        "revenue_2025": 26885.0,
+        "operating_income_2025": 12393.0,
+        "net_ppe_2025": 28241.0,
+        "ppe_depreciation_2025": 1600.0,
+        "cash_2026q2": 822.0,
+        "debt_fair_value_2026q2": 38300.0,
+        "debt_carrying_2026q2": 39863.0,
+        "shares_2026q2": 707.641531,
+        "market_price_2026_10_29": 257.38,
+        "tax_rate_guidance_midpoint": 0.22
+      },
+      "wacc": {
+        "market_equity": 182132.77724877998,
+        "debt_fair_value": 38300.0,
+        "equity_weight": 0.8262508848365382,
+        "debt_weight": 0.1737491151634618,
+        "cost_of_equity": 0.06668009761680936,
+        "after_tax_debt_cost": 0.03159,
+        "wacc": 0.060583224204889236
+      },
+      "bridge_policy": {
+        "debt_fair_value": 38300.0,
+        "cash_and_equivalents": 822.0,
+        "operating_cash_required": 822.0,
+        "operating_lease_liabilities": 0.0,
+        "non_operating_assets": 0.0,
+        "lease_liabilities_included_in_debt": false,
+        "notes": [
+          "All reported cash is treated as operating cash because no supported excess-cash policy is available.",
+          "Operating lease liabilities are excluded to avoid double counting lease costs included in EBIT.",
+          "No verified non-operating asset value is added."
+        ]
+      },
+      "scenarios": {
+        "base": {
+          "scenario": "base",
+          "rows": [
+            {
+              "year": 2026,
+              "revenue": 27960.4,
+              "operating_margin": 0.461,
+              "operating_income": 12889.744400000001,
+              "nopat": 10054.000632000001,
+              "depreciation": 1600.0,
+              "capex": 3800.0,
+              "nwc_investment": 8.603200000000012,
+              "fcff": 7845.397432000002,
+              "beginning_ppe": 28241.0,
+              "ending_ppe": 30441.0,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2027,
+              "revenue": 29078.816000000003,
+              "operating_margin": 0.461,
+              "operating_income": 13405.334176000002,
+              "nopat": 10456.160657280003,
+              "depreciation": 1724.641478701179,
+              "capex": 4000.0,
+              "nwc_investment": 8.94732800000001,
+              "fcff": 8171.854807981183,
+              "beginning_ppe": 30441.0,
+              "ending_ppe": 32716.358521298822,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2028,
+              "revenue": 30096.57456,
+              "operating_margin": 0.461,
+              "operating_income": 13874.520872160001,
+              "nopat": 10822.126280284801,
+              "depreciation": 1853.5524108239126,
+              "capex": 3900.0,
+              "nwc_investment": 8.142068479999987,
+              "fcff": 8767.536622628715,
+              "beginning_ppe": 32716.358521298822,
+              "ending_ppe": 34762.806110474914,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2029,
+              "revenue": 30999.4717968,
+              "operating_margin": 0.461,
+              "operating_income": 14290.756498324801,
+              "nopat": 11146.790068693344,
+              "depreciation": 1969.494344278172,
+              "capex": 3800.0,
+              "nwc_investment": 7.2231778943999965,
+              "fcff": 9309.061235077115,
+              "beginning_ppe": 34762.806110474914,
+              "ending_ppe": 36593.31176619674,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2030,
+              "revenue": 31774.45859172,
+              "operating_margin": 0.461,
+              "operating_income": 14648.02541078292,
+              "nopat": 11425.459820410679,
+              "depreciation": 2073.202040505463,
+              "capex": 3700.0,
+              "nwc_investment": 6.199894359359983,
+              "fcff": 9792.46196655678,
+              "beginning_ppe": 36593.31176619674,
+              "ending_ppe": 38220.109725691276,
+              "ppe_rollforward_gap": 0.0
+            }
+          ],
+          "wacc": 0.060583224204889236,
+          "terminal_growth": 0.025,
+          "pv_explicit": 36666.270495735844,
+          "terminal_value": 282078.80932671495,
+          "pv_terminal": 210206.76802634375,
+          "enterprise_value": 246873.0385220796,
+          "terminal_value_contribution": 0.8514772179447351,
+          "bridge": {
+            "debt_fair_value": 38300.0,
+            "reported_cash": 822.0,
+            "required_operating_cash": 822.0,
+            "excess_cash": 0.0,
+            "operating_lease_liabilities_deducted": 0.0,
+            "non_operating_assets": 0.0,
+            "equity_value": 208573.0385220796,
+            "reconciliation_gap": 0.0
+          },
+          "shares_proxy": 707.641531,
+          "per_share": 294.74391960479716
+        },
+        "conservative": {
+          "scenario": "conservative",
+          "rows": [
+            {
+              "year": 2026,
+              "revenue": 27691.55,
+              "operating_margin": 0.45,
+              "operating_income": 12461.1975,
+              "nopat": 9719.734050000001,
+              "depreciation": 1600.0,
+              "capex": 3900.0,
+              "nwc_investment": 8.065499999999993,
+              "fcff": 7411.668550000001,
+              "beginning_ppe": 28241.0,
+              "ending_ppe": 30541.0,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2027,
+              "revenue": 28383.838749999995,
+              "operating_margin": 0.45,
+              "operating_income": 12772.727437499998,
+              "nopat": 9962.727401249998,
+              "depreciation": 1730.3070004603235,
+              "capex": 4100.0,
+              "nwc_investment": 6.922887499999961,
+              "fcff": 7586.111514210322,
+              "beginning_ppe": 30541.0,
+              "ending_ppe": 32910.69299953968,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2028,
+              "revenue": 28951.515524999995,
+              "operating_margin": 0.45,
+              "operating_income": 13028.181986249998,
+              "nopat": 10161.981949275,
+              "depreciation": 1864.5624729741683,
+              "capex": 4000.0,
+              "nwc_investment": 5.676767749999999,
+              "fcff": 8020.867654499168,
+              "beginning_ppe": 32910.69299953968,
+              "ending_ppe": 35046.13052656551,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2029,
+              "revenue": 29530.545835499997,
+              "operating_margin": 0.45,
+              "operating_income": 13288.745625975,
+              "nopat": 10365.2215882605,
+              "depreciation": 1985.546150720754,
+              "capex": 3900.0,
+              "nwc_investment": 5.790303105000021,
+              "fcff": 8444.977435876255,
+              "beginning_ppe": 35046.13052656551,
+              "ending_ppe": 36960.58437584476,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2030,
+              "revenue": 30121.156752209998,
+              "operating_margin": 0.45,
+              "operating_income": 13554.520538494498,
+              "nopat": 10572.526020025709,
+              "depreciation": 2094.0099501204495,
+              "capex": 3800.0,
+              "nwc_investment": 5.906109167100003,
+              "fcff": 8860.62986097906,
+              "beginning_ppe": 36960.58437584476,
+              "ending_ppe": 38666.574425724306,
+              "ppe_rollforward_gap": 0.0
+            }
+          ],
+          "wacc": 0.060583224204889236,
+          "terminal_growth": 0.02,
+          "pv_explicit": 33733.35933277472,
+          "terminal_value": 222698.9756301771,
+          "pv_terminal": 165956.57086660672,
+          "enterprise_value": 199689.93019938143,
+          "terminal_value_contribution": 0.8310713049020876,
+          "bridge": {
+            "debt_fair_value": 38300.0,
+            "reported_cash": 822.0,
+            "required_operating_cash": 822.0,
+            "excess_cash": 0.0,
+            "operating_lease_liabilities_deducted": 0.0,
+            "non_operating_assets": 0.0,
+            "equity_value": 161389.93019938143,
+            "reconciliation_gap": 0.0
+          },
+          "shares_proxy": 707.641531,
+          "per_share": 228.06735208335508
+        },
+        "optimistic": {
+          "scenario": "optimistic",
+          "rows": [
+            {
+              "year": 2026,
+              "revenue": 28229.25,
+              "operating_margin": 0.47,
+              "operating_income": 13267.7475,
+              "nopat": 10348.84305,
+              "depreciation": 1600.0,
+              "capex": 3700.0,
+              "nwc_investment": 8.0655,
+              "fcff": 8240.777549999999,
+              "beginning_ppe": 28241.0,
+              "ending_ppe": 30341.0,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2027,
+              "revenue": 29499.566249999996,
+              "operating_margin": 0.47,
+              "operating_income": 13864.796137499998,
+              "nopat": 10814.540987249999,
+              "depreciation": 1718.9759569420346,
+              "capex": 3800.0,
+              "nwc_investment": 7.621897499999977,
+              "fcff": 8725.895046692034,
+              "beginning_ppe": 30341.0,
+              "ending_ppe": 32422.024043057965,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2028,
+              "revenue": 30679.548899999998,
+              "operating_margin": 0.47,
+              "operating_income": 14419.387982999999,
+              "nopat": 11247.12262674,
+              "depreciation": 1836.8768269145123,
+              "capex": 3700.0,
+              "nwc_investment": 7.079895900000011,
+              "fcff": 9376.919557754512,
+              "beginning_ppe": 32422.024043057965,
+              "ending_ppe": 34285.14721614345,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2029,
+              "revenue": 31753.333111499996,
+              "operating_margin": 0.47,
+              "operating_income": 14924.066562404998,
+              "nopat": 11640.771918675899,
+              "depreciation": 1942.432475685334,
+              "capex": 3600.0,
+              "nwc_investment": 6.442705268999991,
+              "fcff": 9976.761689092233,
+              "beginning_ppe": 34285.14721614345,
+              "ending_ppe": 35942.71474045812,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2030,
+              "revenue": 32705.933104844997,
+              "operating_margin": 0.47,
+              "operating_income": 15371.788559277147,
+              "nopat": 11989.995076236175,
+              "depreciation": 2036.3423244478945,
+              "capex": 3500.0,
+              "nwc_investment": 5.715599960070001,
+              "fcff": 10520.621800723999,
+              "beginning_ppe": 35942.71474045812,
+              "ending_ppe": 37406.37241601023,
+              "ppe_rollforward_gap": 0.0
+            }
+          ],
+          "wacc": 0.060583224204889236,
+          "terminal_growth": 0.025,
+          "pv_explicit": 39112.77106344328,
+          "terminal_value": 303053.96957986726,
+          "pv_terminal": 225837.57934525766,
+          "enterprise_value": 264950.35040870094,
+          "terminal_value_contribution": 0.8523769792977831,
+          "bridge": {
+            "debt_fair_value": 38300.0,
+            "reported_cash": 822.0,
+            "required_operating_cash": 822.0,
+            "excess_cash": 0.0,
+            "operating_lease_liabilities_deducted": 0.0,
+            "non_operating_assets": 0.0,
+            "equity_value": 226650.35040870094,
+            "reconciliation_gap": 0.0
+          },
+          "shares_proxy": 707.641531,
+          "per_share": 320.2897801778411
+        },
+        "ai_validated_conservative": {
+          "scenario": "ai_validated_conservative",
+          "rows": [
+            {
+              "year": 2026,
+              "revenue": 27691.55,
+              "operating_margin": 0.44,
+              "operating_income": 12184.282,
+              "nopat": 9503.739959999999,
+              "depreciation": 1600.0,
+              "capex": 3900.0,
+              "nwc_investment": 8.065499999999993,
+              "fcff": 7195.674459999999,
+              "beginning_ppe": 28241.0,
+              "ending_ppe": 30541.0,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2027,
+              "revenue": 28383.838749999995,
+              "operating_margin": 0.45,
+              "operating_income": 12772.727437499998,
+              "nopat": 9962.727401249998,
+              "depreciation": 1730.3070004603235,
+              "capex": 4100.0,
+              "nwc_investment": 6.922887499999961,
+              "fcff": 7586.111514210322,
+              "beginning_ppe": 30541.0,
+              "ending_ppe": 32910.69299953968,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2028,
+              "revenue": 28951.515524999995,
+              "operating_margin": 0.45,
+              "operating_income": 13028.181986249998,
+              "nopat": 10161.981949275,
+              "depreciation": 1864.5624729741683,
+              "capex": 4000.0,
+              "nwc_investment": 5.676767749999999,
+              "fcff": 8020.867654499168,
+              "beginning_ppe": 32910.69299953968,
+              "ending_ppe": 35046.13052656551,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2029,
+              "revenue": 29530.545835499997,
+              "operating_margin": 0.45,
+              "operating_income": 13288.745625975,
+              "nopat": 10365.2215882605,
+              "depreciation": 1985.546150720754,
+              "capex": 3900.0,
+              "nwc_investment": 5.790303105000021,
+              "fcff": 8444.977435876255,
+              "beginning_ppe": 35046.13052656551,
+              "ending_ppe": 36960.58437584476,
+              "ppe_rollforward_gap": 0.0
+            },
+            {
+              "year": 2030,
+              "revenue": 30121.156752209998,
+              "operating_margin": 0.45,
+              "operating_income": 13554.520538494498,
+              "nopat": 10572.526020025709,
+              "depreciation": 2094.0099501204495,
+              "capex": 3800.0,
+              "nwc_investment": 5.906109167100003,
+              "fcff": 8860.62986097906,
+              "beginning_ppe": 36960.58437584476,
+              "ending_ppe": 38666.574425724306,
+              "ppe_rollforward_gap": 0.0
+            }
+          ],
+          "wacc": 0.060583224204889236,
+          "terminal_growth": 0.02,
+          "pv_explicit": 33529.703377192425,
+          "terminal_value": 222698.9756301771,
+          "pv_terminal": 165956.57086660672,
+          "enterprise_value": 199486.27424379915,
+          "terminal_value_contribution": 0.8319197473395357,
+          "bridge": {
+            "debt_fair_value": 38300.0,
+            "reported_cash": 822.0,
+            "required_operating_cash": 822.0,
+            "excess_cash": 0.0,
+            "operating_lease_liabilities_deducted": 0.0,
+            "non_operating_assets": 0.0,
+            "equity_value": 161186.27424379915,
+            "reconciliation_gap": 0.0
+          },
+          "shares_proxy": 707.641531,
+          "per_share": 227.77955671428668
+        }
+      },
+      "decision_scenario": "ai_validated_conservative",
+      "ai_scenario_trace": {
+        "status": "human_approved_applied",
+        "target_scenario": "conservative",
+        "decision_scenario": "ai_validated_conservative",
+        "affected_assumption": "operating_margin_year_1",
+        "prior_value": 0.45,
+        "applied_value": 0.44,
+        "units": "percent_of_revenue",
+        "source_id": "SEC-10Q-2026Q2",
+        "human_approval": {
+          "status": "user_authorized_analyst_stress",
+          "actor": "user",
+          "authorization_basis": "User instruction authorizing an AI-assisted analyst-defined downside stress scenario; not an independent human review or filing-supported forecast.",
+          "timestamp_utc": "2026-12-09T05:42:46.774418+00:00"
+        }
+      },
+      "market_price": 257.38,
+      "conservative_intrinsic_value": 227.77955671428668,
+      "margin_of_safety": -0.1299521507228253,
+      "implied_market_price_downside": -0.1150067731980469,
+      "margin_of_safety_thresholds": {
+        "10%": false,
+        "20%": false,
+        "30%": false
+      },
+      "eligibility_status": "insufficient_evidence",
+      "eligibility_reasons": [
+        "707.641531M is a June 30 point-in-time common-share proxy, not an exact October 29 fully diluted share count.",
+        "4.05% is a historical accounting cost-of-debt proxy, not a forward marginal borrowing cost.",
+        "$38.3B debt fair value is from June 30 and is stale relative to the October 29 decision date.",
+        "Lease and non-operating-asset bridge scope remains an explicit research limitation.",
+        "Conservative intrinsic value does not meet even the proposed 10% margin-of-safety threshold."
+      ],
+      "reverse_dcf_uniform_growth_shift": -0.021028216660488402,
+      "sensitivity": {
+        "wacc_terminal_growth_per_share": {
+          "5.5583%": {
+            "2.0%": 301.10271176323505,
+            "2.5%": 352.3121604528161,
+            "3.0%": 423.5384171410522
+          },
+          "6.0583%": {
+            "2.0%": 256.87545241602976,
+            "2.5%": 294.74391960479716,
+            "3.0%": 344.99449109201004
+          },
+          "6.5583%": {
+            "2.0%": 222.35830729269261,
+            "2.5%": 251.36829186380257,
+            "3.0%": 288.53099031043706
+          }
+        },
+        "operating_margin_per_share": {
+          "45.0%": 284.9507548245729,
+          "46.1%": 294.74391960479716,
+          "47.0%": 302.7565089704352
+        },
+        "share_count_proxy_per_share": {
+          "-2%": 301.79645396304346,
+          "+0%": 294.74391960479716,
+          "+2%": 288.00580986920284
+        },
+        "pre_tax_debt_cost": {
+          "-1%": {
+            "wacc": 0.05922798110661423,
+            "per_share": 308.6852728145515
+          },
+          "+0%": {
+            "wacc": 0.060583224204889236,
+            "per_share": 294.74391960479716
+          },
+          "+1%": {
+            "wacc": 0.061938467303164234,
+            "per_share": 281.8261566291627
+          }
+        }
+      },
+      "known_answer_per_share": 27.49737039819684
+    },
+    "integration": {
+      "component": "corporate_to_investment_integration",
+      "corporate_gate_passes": false,
+      "actual_permitted_mcd_weight": 0.0,
+      "conditional_satellite_research": [
+        {
+          "mcd_weight": 0.0,
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.4,
+            "MCD": 0.0
+          },
+          "full_60_month_return": 0.0691465515747965,
+          "full_60_month_volatility": 0.060377429292747975,
+          "full_60_month_feasible": true,
+          "trailing_36_month_return": 0.1071844826780921,
+          "trailing_36_month_volatility": 0.04704155981370454,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": true,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "base_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.01,
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.39,
+            "MCD": 0.01
+          },
+          "full_60_month_return": 0.0682593044047901,
+          "full_60_month_volatility": 0.05965421488332402,
+          "full_60_month_feasible": true,
+          "trailing_36_month_return": 0.10509791950670531,
+          "trailing_36_month_volatility": 0.04622529476504697,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": true,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "base_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.02,
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.38,
+            "MCD": 0.02
+          },
+          "full_60_month_return": 0.0673720572347837,
+          "full_60_month_volatility": 0.058976192105812834,
+          "full_60_month_feasible": true,
+          "trailing_36_month_return": 0.10301135633531852,
+          "trailing_36_month_volatility": 0.045469463735190445,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": true,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "base_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.03,
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.37,
+            "MCD": 0.03
+          },
+          "full_60_month_return": 0.06648481006477731,
+          "full_60_month_volatility": 0.05834493648868433,
+          "full_60_month_feasible": true,
+          "trailing_36_month_return": 0.10092479316393174,
+          "trailing_36_month_volatility": 0.0447771271795914,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": true,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "base_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.04,
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.36000000000000004,
+            "MCD": 0.04
+          },
+          "full_60_month_return": 0.06559756289477092,
+          "full_60_month_volatility": 0.05776198134626619,
+          "full_60_month_feasible": true,
+          "trailing_36_month_return": 0.09883822999254496,
+          "trailing_36_month_volatility": 0.04415127217181845,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": true,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "base_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.05,
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.35000000000000003,
+            "MCD": 0.05
+          },
+          "full_60_month_return": 0.06471031572476452,
+          "full_60_month_volatility": 0.057228802720615465,
+          "full_60_month_feasible": false,
+          "trailing_36_month_return": 0.09675166682115818,
+          "trailing_36_month_volatility": 0.04359476207256853,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": false,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "base_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.0,
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.15000000000000002,
+            "MCD": 0.0
+          },
+          "full_60_month_return": 0.04839415224298864,
+          "full_60_month_volatility": 0.023654193936933656,
+          "full_60_month_feasible": false,
+          "trailing_36_month_return": 0.06748153292036865,
+          "trailing_36_month_volatility": 0.01792102329363323,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": false,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "stress_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.01,
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.14,
+            "MCD": 0.01
+          },
+          "full_60_month_return": 0.04750690507298224,
+          "full_60_month_volatility": 0.022945272303023432,
+          "full_60_month_feasible": false,
+          "trailing_36_month_return": 0.06539496974898186,
+          "trailing_36_month_volatility": 0.017190626381318422,
+          "trailing_36_month_feasible": true,
+          "financially_feasible": false,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "stress_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.02,
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.13000000000000003,
+            "MCD": 0.02
+          },
+          "full_60_month_return": 0.04661965790297585,
+          "full_60_month_volatility": 0.022356758439555723,
+          "full_60_month_feasible": false,
+          "trailing_36_month_return": 0.06330840657759508,
+          "trailing_36_month_volatility": 0.016634209470678195,
+          "trailing_36_month_feasible": false,
+          "financially_feasible": false,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "stress_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.03,
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.12000000000000002,
+            "MCD": 0.03
+          },
+          "full_60_month_return": 0.04573241073296944,
+          "full_60_month_volatility": 0.021898362299503663,
+          "full_60_month_feasible": false,
+          "trailing_36_month_return": 0.061221843406208294,
+          "trailing_36_month_volatility": 0.01626963256769809,
+          "trailing_36_month_feasible": false,
+          "financially_feasible": false,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "stress_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.04,
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.11000000000000001,
+            "MCD": 0.04
+          },
+          "full_60_month_return": 0.044845163562963045,
+          "full_60_month_volatility": 0.021578377869685358,
+          "full_60_month_feasible": false,
+          "trailing_36_month_return": 0.05913528023482151,
+          "trailing_36_month_volatility": 0.016109925291651343,
+          "trailing_36_month_feasible": false,
+          "financially_feasible": false,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "stress_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        },
+        {
+          "mcd_weight": 0.05,
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.10000000000000002,
+            "MCD": 0.05
+          },
+          "full_60_month_return": 0.043957916392956646,
+          "full_60_month_volatility": 0.021403013997669963,
+          "full_60_month_feasible": false,
+          "trailing_36_month_return": 0.05704871706343472,
+          "trailing_36_month_volatility": 0.016161162450716717,
+          "trailing_36_month_feasible": false,
+          "financially_feasible": false,
+          "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+          "allocation_case": "stress_core_weights",
+          "proposed_satellite_limit_pass": true,
+          "issuer_limit": 0.08,
+          "aggregate_issuer_exposure": null,
+          "issuer_constraint_pass": true,
+          "implementation_approval": false,
+          "implementation_blockers": [
+            "look-through issuer exposure",
+            "portfolio NAV",
+            "current holdings",
+            "liquidity/redemption terms",
+            "turnover/trade data",
+            "loss-provision definition",
+            "verified transaction costs",
+            "indirect MCD exposure is unknown; 8% issuer aggregation cannot be verified",
+            "mandate evidence is incomplete; hypothetical scenario is not executable"
+          ]
+        }
+      ],
+      "financial_action_recommendation": {
+        "action": "defer MCD satellite",
+        "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+      },
+      "system_approval_recommendation": {
+        "status": "revise",
+        "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+      },
+      "implementation_approval": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+.env
+*.key
+secrets/
+.venv/
+.python314/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+# Third-party archives and vendor-derived datasets remain local pending
+# redistribution review. See data/README.md.
+data/raw/*
+data/processed/*
+!data/raw/
+!data/raw/yahoo-MCD-daily-2026-10-29.json
+!data/processed/
+!data/processed/monthly-adjusted-prices-2021-09_to_2026-09.csv
+!data/processed/meridian-aligned-monthly-adjusted-prices-2021-09_to_2026-09.csv
+!data/processed/monthly-adjusted-returns-2021-10_to_2026-09.csv
+!data/processed/mcd-beta-monthly-results.json

@@ -1,0 +1,2346 @@
+{
+  "component": "investment_portfolio",
+  "data_coverage": {
+    "first_month": "2021-09",
+    "last_month": "2026-09",
+    "price_observations": 61,
+    "return_observations": 60,
+    "adjustment_convention": "Yahoo adjusted close; provider adjustment method retained as a limitation."
+  },
+  "simplified_model_target": 0.065,
+  "original_mandate_objective": "CPI + 4% net of costs over rolling five-year periods; not tested by this historical arithmetic-return model.",
+  "annualization": "Arithmetic mean monthly return \u00d7 12; sample monthly standard deviation \u00d7 sqrt(12).",
+  "transaction_cost_treatment": "0 bp base overlay. No cost is deducted because verified all-in fund/trading costs are unavailable and adjusted-price returns may already embed fund expenses. Cost sensitivity remains required before implementation.",
+  "base": {
+    "sleeves": {
+      "BIL": {
+        "expected_return": 0.03594271264390392,
+        "volatility": 0.00506795389467392
+      },
+      "IEF": {
+        "expected_return": -0.01788708249356501,
+        "volatility": 0.07653847620573878
+      },
+      "LQD": {
+        "expected_return": -0.008059957289192931,
+        "volatility": 0.09788361152937793
+      },
+      "VT": {
+        "expected_return": 0.11895230997113537,
+        "volatility": 0.14917161193362874
+      }
+    },
+    "covariance": [
+      [
+        2.5684156678540557e-05,
+        8.048762727172286e-05,
+        0.00012943727485716563,
+        0.00015800104686701063
+      ],
+      [
+        8.048762727172286e-05,
+        0.005858138339896443,
+        0.006995908301017184,
+        0.007171064584052958
+      ],
+      [
+        0.00012943727485716563,
+        0.006995908301017184,
+        0.009581201406034169,
+        0.011592506760280284
+      ],
+      [
+        0.00015800104686701063,
+        0.007171064584052958,
+        0.011592506760280284,
+        0.02225216980687713
+      ]
+    ],
+    "correlations": {
+      "BIL": {
+        "BIL": 1.0000000000000002,
+        "IEF": 0.2074993104847088,
+        "LQD": 0.260925618013333,
+        "VT": 0.20899751700317312
+      },
+      "IEF": {
+        "BIL": 0.2074993104847088,
+        "IEF": 1.0000000000000002,
+        "LQD": 0.9338009509903253,
+        "VT": 0.6280838688352748
+      },
+      "LQD": {
+        "BIL": 0.260925618013333,
+        "IEF": 0.9338009509903253,
+        "LQD": 1.0000000000000002,
+        "VT": 0.7939281308653635
+      },
+      "VT": {
+        "BIL": 0.20899751700317312,
+        "IEF": 0.6280838688352748,
+        "LQD": 0.7939281308653635,
+        "VT": 1.0
+      }
+    },
+    "allocation": {
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.4
+      },
+      "expected_return": 0.0691465515747965,
+      "volatility": 0.060377429292747975,
+      "reserve_eligible_weight": 0.6000000000000001
+    },
+    "benchmark": {
+      "weights": {
+        "BIL": 0.0,
+        "IEF": 0.0,
+        "LQD": 0.4,
+        "VT": 0.6
+      },
+      "expected_return": 0.06814740306700405,
+      "volatility": 0.12291532288683853,
+      "reserve_eligible_weight": 0.0
+    },
+    "returns_observations": 60
+  },
+  "stress": {
+    "sleeves": {
+      "BIL": {
+        "expected_return": 0.04365976306573457,
+        "volatility": 0.002134805246046547
+      },
+      "IEF": {
+        "expected_return": 0.03069552562796281,
+        "volatility": 0.06660176099493441
+      },
+      "LQD": {
+        "expected_return": 0.04842830718310524,
+        "volatility": 0.07822452451061786
+      },
+      "VT": {
+        "expected_return": 0.20247156209662837,
+        "volatility": 0.11708906696389905
+      }
+    },
+    "covariance": [
+      [
+        4.557393438547858e-06,
+        2.381563629323303e-05,
+        3.928565249613043e-05,
+        3.685781598381975e-05
+      ],
+      [
+        2.381563629323303e-05,
+        0.004435794567626367,
+        0.004874305168226185,
+        0.004293275415960628
+      ],
+      [
+        3.928565249613043e-05,
+        0.004874305168226185,
+        0.006119076234912252,
+        0.0062980847081539415
+      ],
+      [
+        3.685781598381975e-05,
+        0.004293275415960628,
+        0.0062980847081539415,
+        0.01370984960247644
+      ]
+    ],
+    "correlations": {
+      "BIL": {
+        "BIL": 1.0000000000000002,
+        "IEF": 0.1675013129290842,
+        "LQD": 0.23525170377572727,
+        "VT": 0.1474534678269104
+      },
+      "IEF": {
+        "BIL": 0.1675013129290842,
+        "IEF": 1.0,
+        "LQD": 0.9355867691528332,
+        "VT": 0.5505372281574507
+      },
+      "LQD": {
+        "BIL": 0.23525170377572727,
+        "IEF": 0.9355867691528332,
+        "LQD": 0.9999999999999997,
+        "VT": 0.68762114038667
+      },
+      "VT": {
+        "BIL": 0.1474534678269104,
+        "IEF": 0.5505372281574507,
+        "LQD": 0.68762114038667,
+        "VT": 1.0000000000000002
+      }
+    },
+    "allocation": {
+      "weights": {
+        "BIL": 0.8500000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.15000000000000002
+      },
+      "expected_return": 0.06748153292036865,
+      "volatility": 0.01792102329363323,
+      "reserve_eligible_weight": 0.8500000000000001
+    },
+    "benchmark": {
+      "weights": {
+        "BIL": 0.0,
+        "IEF": 0.0,
+        "LQD": 0.4,
+        "VT": 0.6
+      },
+      "expected_return": 0.1408542601312191,
+      "volatility": 0.09453929719641124,
+      "reserve_eligible_weight": 0.0
+    },
+    "returns_observations": 36
+  },
+  "jointly_feasible_range": {
+    "lower": {
+      "stress_blend": 0.0,
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.4
+      }
+    },
+    "upper": {
+      "stress_blend": 0.19,
+      "weights": {
+        "BIL": 0.6475000000000002,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.3525000000000001
+      }
+    },
+    "method": "1% blend grid; every reported endpoint meets the simplified return and reserve constraints in both windows."
+  },
+  "largest_base_stress_weight_change": 0.25,
+  "allocation_instability_flag": true,
+  "transaction_cost_sensitivity": [
+    {
+      "cost_basis_points": 0,
+      "base_allocation": {
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4
+        },
+        "expected_return": 0.0691465515747965,
+        "volatility": 0.060377429292747975,
+        "reserve_eligible_weight": 0.6000000000000001
+      },
+      "stress_allocation": {
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.15000000000000002
+        },
+        "expected_return": 0.06748153292036865,
+        "volatility": 0.01792102329363323,
+        "reserve_eligible_weight": 0.8500000000000001
+      },
+      "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+    },
+    {
+      "cost_basis_points": 10,
+      "base_allocation": {
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4
+        },
+        "expected_return": 0.0681465515747965,
+        "volatility": 0.060377429292747975,
+        "reserve_eligible_weight": 0.6000000000000001
+      },
+      "stress_allocation": {
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.15000000000000002
+        },
+        "expected_return": 0.06648153292036864,
+        "volatility": 0.01792102329363323,
+        "reserve_eligible_weight": 0.8500000000000001
+      },
+      "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+    },
+    {
+      "cost_basis_points": 25,
+      "base_allocation": {
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4
+        },
+        "expected_return": 0.0666465515747965,
+        "volatility": 0.060377429292747975,
+        "reserve_eligible_weight": 0.6000000000000001
+      },
+      "stress_allocation": {
+        "weights": {
+          "BIL": 0.8,
+          "IEF": 0.0,
+          "LQD": 0.05,
+          "VT": 0.15000000000000002
+        },
+        "expected_return": 0.06521996012623718,
+        "volatility": 0.020812160798479997,
+        "reserve_eligible_weight": 0.8
+      },
+      "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+    },
+    {
+      "cost_basis_points": 50,
+      "base_allocation": {
+        "weights": {
+          "BIL": 0.55,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.45
+        },
+        "expected_return": 0.06829703144115808,
+        "volatility": 0.06776462470557221,
+        "reserve_eligible_weight": 0.55
+      },
+      "stress_allocation": {
+        "weights": {
+          "BIL": 0.8,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.2
+        },
+        "expected_return": 0.07042212287191334,
+        "volatility": 0.023729838116062878,
+        "reserve_eligible_weight": 0.8
+      },
+      "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+    }
+  ],
+  "satellite_research_by_window": {
+    "window_definitions": {
+      "full_60_month": "All 60 completed monthly returns, 2021-10 through 2026-09.",
+      "trailing_36_month": "Most recent 36 completed monthly returns, 2023-10 through 2026-09."
+    },
+    "allocation_cases": {
+      "base_core_weights": {
+        "starting_core_weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4
+        },
+        "full_60_month": [
+          {
+            "mcd_weight": 0.0,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.4,
+              "MCD": 0.0
+            },
+            "expected_return": 0.0691465515747965,
+            "volatility": 0.060377429292747975,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.01,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.39,
+              "MCD": 0.01
+            },
+            "expected_return": 0.0682593044047901,
+            "volatility": 0.05965421488332402,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.02,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.38,
+              "MCD": 0.02
+            },
+            "expected_return": 0.0673720572347837,
+            "volatility": 0.058976192105812834,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.03,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.37,
+              "MCD": 0.03
+            },
+            "expected_return": 0.06648481006477731,
+            "volatility": 0.05834493648868433,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.04,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.36000000000000004,
+              "MCD": 0.04
+            },
+            "expected_return": 0.06559756289477092,
+            "volatility": 0.05776198134626619,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.05,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.35000000000000003,
+              "MCD": 0.05
+            },
+            "expected_return": 0.06471031572476452,
+            "volatility": 0.057228802720615465,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          }
+        ],
+        "trailing_36_month": [
+          {
+            "mcd_weight": 0.0,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.4,
+              "MCD": 0.0
+            },
+            "expected_return": 0.1071844826780921,
+            "volatility": 0.04704155981370454,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.01,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.39,
+              "MCD": 0.01
+            },
+            "expected_return": 0.10509791950670531,
+            "volatility": 0.04622529476504697,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.02,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.38,
+              "MCD": 0.02
+            },
+            "expected_return": 0.10301135633531852,
+            "volatility": 0.045469463735190445,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.03,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.37,
+              "MCD": 0.03
+            },
+            "expected_return": 0.10092479316393174,
+            "volatility": 0.0447771271795914,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.04,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.36000000000000004,
+              "MCD": 0.04
+            },
+            "expected_return": 0.09883822999254496,
+            "volatility": 0.04415127217181845,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.05,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.35000000000000003,
+              "MCD": 0.05
+            },
+            "expected_return": 0.09675166682115818,
+            "volatility": 0.04359476207256853,
+            "reserve_eligible_weight": 0.6000000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          }
+        ],
+        "joint_0bp": [
+          {
+            "mcd_weight": 0.0,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.4,
+              "MCD": 0.0
+            },
+            "full_60_month_return": 0.0691465515747965,
+            "full_60_month_volatility": 0.060377429292747975,
+            "full_60_month_feasible": true,
+            "trailing_36_month_return": 0.1071844826780921,
+            "trailing_36_month_volatility": 0.04704155981370454,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": true,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.01,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.39,
+              "MCD": 0.01
+            },
+            "full_60_month_return": 0.0682593044047901,
+            "full_60_month_volatility": 0.05965421488332402,
+            "full_60_month_feasible": true,
+            "trailing_36_month_return": 0.10509791950670531,
+            "trailing_36_month_volatility": 0.04622529476504697,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": true,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.02,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.38,
+              "MCD": 0.02
+            },
+            "full_60_month_return": 0.0673720572347837,
+            "full_60_month_volatility": 0.058976192105812834,
+            "full_60_month_feasible": true,
+            "trailing_36_month_return": 0.10301135633531852,
+            "trailing_36_month_volatility": 0.045469463735190445,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": true,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.03,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.37,
+              "MCD": 0.03
+            },
+            "full_60_month_return": 0.06648481006477731,
+            "full_60_month_volatility": 0.05834493648868433,
+            "full_60_month_feasible": true,
+            "trailing_36_month_return": 0.10092479316393174,
+            "trailing_36_month_volatility": 0.0447771271795914,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": true,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.04,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.36000000000000004,
+              "MCD": 0.04
+            },
+            "full_60_month_return": 0.06559756289477092,
+            "full_60_month_volatility": 0.05776198134626619,
+            "full_60_month_feasible": true,
+            "trailing_36_month_return": 0.09883822999254496,
+            "trailing_36_month_volatility": 0.04415127217181845,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": true,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.05,
+            "weights": {
+              "BIL": 0.6000000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.35000000000000003,
+              "MCD": 0.05
+            },
+            "full_60_month_return": 0.06471031572476452,
+            "full_60_month_volatility": 0.057228802720615465,
+            "full_60_month_feasible": false,
+            "trailing_36_month_return": 0.09675166682115818,
+            "trailing_36_month_volatility": 0.04359476207256853,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": false,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          }
+        ],
+        "joint_cost_overlays": {
+          "0": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.4,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.0691465515747965,
+              "full_60_month_volatility": 0.060377429292747975,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.1071844826780921,
+              "trailing_36_month_volatility": 0.04704155981370454,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.39,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.0682593044047901,
+              "full_60_month_volatility": 0.05965421488332402,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.10509791950670531,
+              "trailing_36_month_volatility": 0.04622529476504697,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.38,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.0673720572347837,
+              "full_60_month_volatility": 0.058976192105812834,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.10301135633531852,
+              "trailing_36_month_volatility": 0.045469463735190445,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.37,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.06648481006477731,
+              "full_60_month_volatility": 0.05834493648868433,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.10092479316393174,
+              "trailing_36_month_volatility": 0.0447771271795914,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.36000000000000004,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.06559756289477092,
+              "full_60_month_volatility": 0.05776198134626619,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.09883822999254496,
+              "trailing_36_month_volatility": 0.04415127217181845,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.35000000000000003,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.06471031572476452,
+              "full_60_month_volatility": 0.057228802720615465,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09675166682115818,
+              "trailing_36_month_volatility": 0.04359476207256853,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ],
+          "10": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.4,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.0681465515747965,
+              "full_60_month_volatility": 0.060377429292747975,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.1061844826780921,
+              "trailing_36_month_volatility": 0.04704155981370454,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.39,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.06725930440479011,
+              "full_60_month_volatility": 0.05965421488332402,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.1040979195067053,
+              "trailing_36_month_volatility": 0.04622529476504697,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.38,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.0663720572347837,
+              "full_60_month_volatility": 0.058976192105812834,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.10201135633531852,
+              "trailing_36_month_volatility": 0.045469463735190445,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.37,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.06548481006477731,
+              "full_60_month_volatility": 0.05834493648868433,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.09992479316393173,
+              "trailing_36_month_volatility": 0.0447771271795914,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.36000000000000004,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.06459756289477091,
+              "full_60_month_volatility": 0.05776198134626619,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09783822999254496,
+              "trailing_36_month_volatility": 0.04415127217181845,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.35000000000000003,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.06371031572476452,
+              "full_60_month_volatility": 0.057228802720615465,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09575166682115817,
+              "trailing_36_month_volatility": 0.04359476207256853,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ],
+          "25": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.4,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.0666465515747965,
+              "full_60_month_volatility": 0.060377429292747975,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.10468448267809209,
+              "trailing_36_month_volatility": 0.04704155981370454,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.39,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.06575930440479011,
+              "full_60_month_volatility": 0.05965421488332402,
+              "full_60_month_feasible": true,
+              "trailing_36_month_return": 0.1025979195067053,
+              "trailing_36_month_volatility": 0.04622529476504697,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": true,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.38,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.0648720572347837,
+              "full_60_month_volatility": 0.058976192105812834,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.10051135633531852,
+              "trailing_36_month_volatility": 0.045469463735190445,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.37,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.06398481006477731,
+              "full_60_month_volatility": 0.05834493648868433,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09842479316393173,
+              "trailing_36_month_volatility": 0.0447771271795914,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.36000000000000004,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.0630975628947709,
+              "full_60_month_volatility": 0.05776198134626619,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09633822999254496,
+              "trailing_36_month_volatility": 0.04415127217181845,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.35000000000000003,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.062210315724764514,
+              "full_60_month_volatility": 0.057228802720615465,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09425166682115818,
+              "trailing_36_month_volatility": 0.04359476207256853,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ],
+          "50": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.4,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.0641465515747965,
+              "full_60_month_volatility": 0.060377429292747975,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.1021844826780921,
+              "trailing_36_month_volatility": 0.04704155981370454,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.39,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.0632593044047901,
+              "full_60_month_volatility": 0.05965421488332402,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.10009791950670531,
+              "trailing_36_month_volatility": 0.04622529476504697,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.38,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.06237205723478371,
+              "full_60_month_volatility": 0.058976192105812834,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09801135633531852,
+              "trailing_36_month_volatility": 0.045469463735190445,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.37,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.06148481006477731,
+              "full_60_month_volatility": 0.05834493648868433,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09592479316393174,
+              "trailing_36_month_volatility": 0.0447771271795914,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.36000000000000004,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.06059756289477092,
+              "full_60_month_volatility": 0.05776198134626619,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09383822999254496,
+              "trailing_36_month_volatility": 0.04415127217181845,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.6000000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.35000000000000003,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.05971031572476452,
+              "full_60_month_volatility": 0.057228802720615465,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.09175166682115818,
+              "trailing_36_month_volatility": 0.04359476207256853,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ]
+        }
+      },
+      "stress_core_weights": {
+        "starting_core_weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.15000000000000002
+        },
+        "full_60_month": [
+          {
+            "mcd_weight": 0.0,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.15000000000000002,
+              "MCD": 0.0
+            },
+            "expected_return": 0.04839415224298864,
+            "volatility": 0.023654193936933656,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.01,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.14,
+              "MCD": 0.01
+            },
+            "expected_return": 0.04750690507298224,
+            "volatility": 0.022945272303023432,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.02,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.13000000000000003,
+              "MCD": 0.02
+            },
+            "expected_return": 0.04661965790297585,
+            "volatility": 0.022356758439555723,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.03,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.12000000000000002,
+              "MCD": 0.03
+            },
+            "expected_return": 0.04573241073296944,
+            "volatility": 0.021898362299503663,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.04,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.11000000000000001,
+              "MCD": 0.04
+            },
+            "expected_return": 0.044845163562963045,
+            "volatility": 0.021578377869685358,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.05,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.10000000000000002,
+              "MCD": 0.05
+            },
+            "expected_return": 0.043957916392956646,
+            "volatility": 0.021403013997669963,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          }
+        ],
+        "trailing_36_month": [
+          {
+            "mcd_weight": 0.0,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.15000000000000002,
+              "MCD": 0.0
+            },
+            "expected_return": 0.06748153292036865,
+            "volatility": 0.01792102329363323,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.01,
+            "annual_cost": 0.0,
+            "financially_feasible": true,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.14,
+              "MCD": 0.01
+            },
+            "expected_return": 0.06539496974898186,
+            "volatility": 0.017190626381318422,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.02,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.13000000000000003,
+              "MCD": 0.02
+            },
+            "expected_return": 0.06330840657759508,
+            "volatility": 0.016634209470678195,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.03,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.12000000000000002,
+              "MCD": 0.03
+            },
+            "expected_return": 0.061221843406208294,
+            "volatility": 0.01626963256769809,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.04,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.11000000000000001,
+              "MCD": 0.04
+            },
+            "expected_return": 0.05913528023482151,
+            "volatility": 0.016109925291651343,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          },
+          {
+            "mcd_weight": 0.05,
+            "annual_cost": 0.0,
+            "financially_feasible": false,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.10000000000000002,
+              "MCD": 0.05
+            },
+            "expected_return": 0.05704871706343472,
+            "volatility": 0.016161162450716717,
+            "reserve_eligible_weight": 0.8500000000000001,
+            "research_note": "Historical MCD adjusted returns/covariance only; DCF value is not converted to expected return."
+          }
+        ],
+        "joint_0bp": [
+          {
+            "mcd_weight": 0.0,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.15000000000000002,
+              "MCD": 0.0
+            },
+            "full_60_month_return": 0.04839415224298864,
+            "full_60_month_volatility": 0.023654193936933656,
+            "full_60_month_feasible": false,
+            "trailing_36_month_return": 0.06748153292036865,
+            "trailing_36_month_volatility": 0.01792102329363323,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": false,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.01,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.14,
+              "MCD": 0.01
+            },
+            "full_60_month_return": 0.04750690507298224,
+            "full_60_month_volatility": 0.022945272303023432,
+            "full_60_month_feasible": false,
+            "trailing_36_month_return": 0.06539496974898186,
+            "trailing_36_month_volatility": 0.017190626381318422,
+            "trailing_36_month_feasible": true,
+            "financially_feasible": false,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.02,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.13000000000000003,
+              "MCD": 0.02
+            },
+            "full_60_month_return": 0.04661965790297585,
+            "full_60_month_volatility": 0.022356758439555723,
+            "full_60_month_feasible": false,
+            "trailing_36_month_return": 0.06330840657759508,
+            "trailing_36_month_volatility": 0.016634209470678195,
+            "trailing_36_month_feasible": false,
+            "financially_feasible": false,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.03,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.12000000000000002,
+              "MCD": 0.03
+            },
+            "full_60_month_return": 0.04573241073296944,
+            "full_60_month_volatility": 0.021898362299503663,
+            "full_60_month_feasible": false,
+            "trailing_36_month_return": 0.061221843406208294,
+            "trailing_36_month_volatility": 0.01626963256769809,
+            "trailing_36_month_feasible": false,
+            "financially_feasible": false,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.04,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.11000000000000001,
+              "MCD": 0.04
+            },
+            "full_60_month_return": 0.044845163562963045,
+            "full_60_month_volatility": 0.021578377869685358,
+            "full_60_month_feasible": false,
+            "trailing_36_month_return": 0.05913528023482151,
+            "trailing_36_month_volatility": 0.016109925291651343,
+            "trailing_36_month_feasible": false,
+            "financially_feasible": false,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          },
+          {
+            "mcd_weight": 0.05,
+            "weights": {
+              "BIL": 0.8500000000000001,
+              "IEF": 0.0,
+              "LQD": 0.0,
+              "VT": 0.10000000000000002,
+              "MCD": 0.05
+            },
+            "full_60_month_return": 0.043957916392956646,
+            "full_60_month_volatility": 0.021403013997669963,
+            "full_60_month_feasible": false,
+            "trailing_36_month_return": 0.05704871706343472,
+            "trailing_36_month_volatility": 0.016161162450716717,
+            "trailing_36_month_feasible": false,
+            "financially_feasible": false,
+            "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+          }
+        ],
+        "joint_cost_overlays": {
+          "0": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.15000000000000002,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.04839415224298864,
+              "full_60_month_volatility": 0.023654193936933656,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06748153292036865,
+              "trailing_36_month_volatility": 0.01792102329363323,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.14,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.04750690507298224,
+              "full_60_month_volatility": 0.022945272303023432,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06539496974898186,
+              "trailing_36_month_volatility": 0.017190626381318422,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.13000000000000003,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.04661965790297585,
+              "full_60_month_volatility": 0.022356758439555723,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06330840657759508,
+              "trailing_36_month_volatility": 0.016634209470678195,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.12000000000000002,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.04573241073296944,
+              "full_60_month_volatility": 0.021898362299503663,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.061221843406208294,
+              "trailing_36_month_volatility": 0.01626963256769809,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.11000000000000001,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.044845163562963045,
+              "full_60_month_volatility": 0.021578377869685358,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.05913528023482151,
+              "trailing_36_month_volatility": 0.016109925291651343,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.10000000000000002,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.043957916392956646,
+              "full_60_month_volatility": 0.021403013997669963,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.05704871706343472,
+              "trailing_36_month_volatility": 0.016161162450716717,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ],
+          "10": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.15000000000000002,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.04739415224298864,
+              "full_60_month_volatility": 0.023654193936933656,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06648153292036864,
+              "trailing_36_month_volatility": 0.01792102329363323,
+              "trailing_36_month_feasible": true,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.14,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.04650690507298224,
+              "full_60_month_volatility": 0.022945272303023432,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06439496974898186,
+              "trailing_36_month_volatility": 0.017190626381318422,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.13000000000000003,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.04561965790297585,
+              "full_60_month_volatility": 0.022356758439555723,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06230840657759508,
+              "trailing_36_month_volatility": 0.016634209470678195,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.12000000000000002,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.04473241073296945,
+              "full_60_month_volatility": 0.021898362299503663,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06022184340620829,
+              "trailing_36_month_volatility": 0.01626963256769809,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.11000000000000001,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.04384516356296305,
+              "full_60_month_volatility": 0.021578377869685358,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.05813528023482151,
+              "trailing_36_month_volatility": 0.016109925291651343,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.10000000000000002,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.04295791639295665,
+              "full_60_month_volatility": 0.021403013997669963,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.05604871706343472,
+              "trailing_36_month_volatility": 0.016161162450716717,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ],
+          "25": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.15000000000000002,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.04589415224298864,
+              "full_60_month_volatility": 0.023654193936933656,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06498153292036865,
+              "trailing_36_month_volatility": 0.01792102329363323,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.14,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.04500690507298224,
+              "full_60_month_volatility": 0.022945272303023432,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06289496974898186,
+              "trailing_36_month_volatility": 0.017190626381318422,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.13000000000000003,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.044119657902975846,
+              "full_60_month_volatility": 0.022356758439555723,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06080840657759508,
+              "trailing_36_month_volatility": 0.016634209470678195,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.12000000000000002,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.04323241073296945,
+              "full_60_month_volatility": 0.021898362299503663,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.058721843406208285,
+              "trailing_36_month_volatility": 0.01626963256769809,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.11000000000000001,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.04234516356296304,
+              "full_60_month_volatility": 0.021578377869685358,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.056635280234821506,
+              "trailing_36_month_volatility": 0.016109925291651343,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.10000000000000002,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.041457916392956644,
+              "full_60_month_volatility": 0.021403013997669963,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.05454871706343472,
+              "trailing_36_month_volatility": 0.016161162450716717,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ],
+          "50": [
+            {
+              "mcd_weight": 0.0,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.15000000000000002,
+                "MCD": 0.0
+              },
+              "full_60_month_return": 0.04339415224298864,
+              "full_60_month_volatility": 0.023654193936933656,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06248153292036865,
+              "trailing_36_month_volatility": 0.01792102329363323,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.01,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.14,
+                "MCD": 0.01
+              },
+              "full_60_month_return": 0.04250690507298224,
+              "full_60_month_volatility": 0.022945272303023432,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.06039496974898186,
+              "trailing_36_month_volatility": 0.017190626381318422,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.02,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.13000000000000003,
+                "MCD": 0.02
+              },
+              "full_60_month_return": 0.041619657902975844,
+              "full_60_month_volatility": 0.022356758439555723,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.05830840657759508,
+              "trailing_36_month_volatility": 0.016634209470678195,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.03,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.12000000000000002,
+                "MCD": 0.03
+              },
+              "full_60_month_return": 0.040732410732969446,
+              "full_60_month_volatility": 0.021898362299503663,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.0562218434062083,
+              "trailing_36_month_volatility": 0.01626963256769809,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.04,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.11000000000000001,
+                "MCD": 0.04
+              },
+              "full_60_month_return": 0.03984516356296305,
+              "full_60_month_volatility": 0.021578377869685358,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.05413528023482151,
+              "trailing_36_month_volatility": 0.016109925291651343,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            },
+            {
+              "mcd_weight": 0.05,
+              "weights": {
+                "BIL": 0.8500000000000001,
+                "IEF": 0.0,
+                "LQD": 0.0,
+                "VT": 0.10000000000000002,
+                "MCD": 0.05
+              },
+              "full_60_month_return": 0.03895791639295665,
+              "full_60_month_volatility": 0.021403013997669963,
+              "full_60_month_feasible": false,
+              "trailing_36_month_return": 0.052048717063434724,
+              "trailing_36_month_volatility": 0.016161162450716717,
+              "trailing_36_month_feasible": false,
+              "financially_feasible": false,
+              "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates."
+            }
+          ]
+        }
+      }
+    },
+    "joint_research": [
+      {
+        "mcd_weight": 0.0,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4,
+          "MCD": 0.0
+        },
+        "full_60_month_return": 0.0691465515747965,
+        "full_60_month_volatility": 0.060377429292747975,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.1071844826780921,
+        "trailing_36_month_volatility": 0.04704155981370454,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.01,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.39,
+          "MCD": 0.01
+        },
+        "full_60_month_return": 0.0682593044047901,
+        "full_60_month_volatility": 0.05965421488332402,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.10509791950670531,
+        "trailing_36_month_volatility": 0.04622529476504697,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.02,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.38,
+          "MCD": 0.02
+        },
+        "full_60_month_return": 0.0673720572347837,
+        "full_60_month_volatility": 0.058976192105812834,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.10301135633531852,
+        "trailing_36_month_volatility": 0.045469463735190445,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.03,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.37,
+          "MCD": 0.03
+        },
+        "full_60_month_return": 0.06648481006477731,
+        "full_60_month_volatility": 0.05834493648868433,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.10092479316393174,
+        "trailing_36_month_volatility": 0.0447771271795914,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.04,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.36000000000000004,
+          "MCD": 0.04
+        },
+        "full_60_month_return": 0.06559756289477092,
+        "full_60_month_volatility": 0.05776198134626619,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.09883822999254496,
+        "trailing_36_month_volatility": 0.04415127217181845,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.05,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.35000000000000003,
+          "MCD": 0.05
+        },
+        "full_60_month_return": 0.06471031572476452,
+        "full_60_month_volatility": 0.057228802720615465,
+        "full_60_month_feasible": false,
+        "trailing_36_month_return": 0.09675166682115818,
+        "trailing_36_month_volatility": 0.04359476207256853,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": false,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.0,
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.15000000000000002,
+          "MCD": 0.0
+        },
+        "full_60_month_return": 0.04839415224298864,
+        "full_60_month_volatility": 0.023654193936933656,
+        "full_60_month_feasible": false,
+        "trailing_36_month_return": 0.06748153292036865,
+        "trailing_36_month_volatility": 0.01792102329363323,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": false,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "stress_core_weights"
+      },
+      {
+        "mcd_weight": 0.01,
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.14,
+          "MCD": 0.01
+        },
+        "full_60_month_return": 0.04750690507298224,
+        "full_60_month_volatility": 0.022945272303023432,
+        "full_60_month_feasible": false,
+        "trailing_36_month_return": 0.06539496974898186,
+        "trailing_36_month_volatility": 0.017190626381318422,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": false,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "stress_core_weights"
+      },
+      {
+        "mcd_weight": 0.02,
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.13000000000000003,
+          "MCD": 0.02
+        },
+        "full_60_month_return": 0.04661965790297585,
+        "full_60_month_volatility": 0.022356758439555723,
+        "full_60_month_feasible": false,
+        "trailing_36_month_return": 0.06330840657759508,
+        "trailing_36_month_volatility": 0.016634209470678195,
+        "trailing_36_month_feasible": false,
+        "financially_feasible": false,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "stress_core_weights"
+      },
+      {
+        "mcd_weight": 0.03,
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.12000000000000002,
+          "MCD": 0.03
+        },
+        "full_60_month_return": 0.04573241073296944,
+        "full_60_month_volatility": 0.021898362299503663,
+        "full_60_month_feasible": false,
+        "trailing_36_month_return": 0.061221843406208294,
+        "trailing_36_month_volatility": 0.01626963256769809,
+        "trailing_36_month_feasible": false,
+        "financially_feasible": false,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "stress_core_weights"
+      },
+      {
+        "mcd_weight": 0.04,
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.11000000000000001,
+          "MCD": 0.04
+        },
+        "full_60_month_return": 0.044845163562963045,
+        "full_60_month_volatility": 0.021578377869685358,
+        "full_60_month_feasible": false,
+        "trailing_36_month_return": 0.05913528023482151,
+        "trailing_36_month_volatility": 0.016109925291651343,
+        "trailing_36_month_feasible": false,
+        "financially_feasible": false,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "stress_core_weights"
+      },
+      {
+        "mcd_weight": 0.05,
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.10000000000000002,
+          "MCD": 0.05
+        },
+        "full_60_month_return": 0.043957916392956646,
+        "full_60_month_volatility": 0.021403013997669963,
+        "full_60_month_feasible": false,
+        "trailing_36_month_return": 0.05704871706343472,
+        "trailing_36_month_volatility": 0.016161162450716717,
+        "trailing_36_month_feasible": false,
+        "financially_feasible": false,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "stress_core_weights"
+      }
+    ],
+    "zero_weight_reconciliation": [
+      {
+        "allocation_case": "base_core_weights",
+        "matching_window": "full_60_month",
+        "core_expected_return": 0.0691465515747965,
+        "satellite_expected_return": 0.0691465515747965,
+        "core_volatility": 0.060377429292747975,
+        "satellite_volatility": 0.060377429292747975,
+        "return_difference": 0.0,
+        "volatility_difference": 0.0,
+        "reconciles": true
+      },
+      {
+        "allocation_case": "stress_core_weights",
+        "matching_window": "trailing_36_month",
+        "core_expected_return": 0.06748153292036865,
+        "satellite_expected_return": 0.06748153292036865,
+        "core_volatility": 0.01792102329363323,
+        "satellite_volatility": 0.01792102329363323,
+        "return_difference": 0.0,
+        "volatility_difference": 0.0,
+        "reconciles": true
+      }
+    ]
+  },
+  "satellite_research": [
+    {
+      "mcd_weight": 0.0,
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.4,
+        "MCD": 0.0
+      },
+      "full_60_month_return": 0.0691465515747965,
+      "full_60_month_volatility": 0.060377429292747975,
+      "full_60_month_feasible": true,
+      "trailing_36_month_return": 0.1071844826780921,
+      "trailing_36_month_volatility": 0.04704155981370454,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": true,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "base_core_weights"
+    },
+    {
+      "mcd_weight": 0.01,
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.39,
+        "MCD": 0.01
+      },
+      "full_60_month_return": 0.0682593044047901,
+      "full_60_month_volatility": 0.05965421488332402,
+      "full_60_month_feasible": true,
+      "trailing_36_month_return": 0.10509791950670531,
+      "trailing_36_month_volatility": 0.04622529476504697,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": true,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "base_core_weights"
+    },
+    {
+      "mcd_weight": 0.02,
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.38,
+        "MCD": 0.02
+      },
+      "full_60_month_return": 0.0673720572347837,
+      "full_60_month_volatility": 0.058976192105812834,
+      "full_60_month_feasible": true,
+      "trailing_36_month_return": 0.10301135633531852,
+      "trailing_36_month_volatility": 0.045469463735190445,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": true,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "base_core_weights"
+    },
+    {
+      "mcd_weight": 0.03,
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.37,
+        "MCD": 0.03
+      },
+      "full_60_month_return": 0.06648481006477731,
+      "full_60_month_volatility": 0.05834493648868433,
+      "full_60_month_feasible": true,
+      "trailing_36_month_return": 0.10092479316393174,
+      "trailing_36_month_volatility": 0.0447771271795914,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": true,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "base_core_weights"
+    },
+    {
+      "mcd_weight": 0.04,
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.36000000000000004,
+        "MCD": 0.04
+      },
+      "full_60_month_return": 0.06559756289477092,
+      "full_60_month_volatility": 0.05776198134626619,
+      "full_60_month_feasible": true,
+      "trailing_36_month_return": 0.09883822999254496,
+      "trailing_36_month_volatility": 0.04415127217181845,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": true,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "base_core_weights"
+    },
+    {
+      "mcd_weight": 0.05,
+      "weights": {
+        "BIL": 0.6000000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.35000000000000003,
+        "MCD": 0.05
+      },
+      "full_60_month_return": 0.06471031572476452,
+      "full_60_month_volatility": 0.057228802720615465,
+      "full_60_month_feasible": false,
+      "trailing_36_month_return": 0.09675166682115818,
+      "trailing_36_month_volatility": 0.04359476207256853,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": false,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "base_core_weights"
+    },
+    {
+      "mcd_weight": 0.0,
+      "weights": {
+        "BIL": 0.8500000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.15000000000000002,
+        "MCD": 0.0
+      },
+      "full_60_month_return": 0.04839415224298864,
+      "full_60_month_volatility": 0.023654193936933656,
+      "full_60_month_feasible": false,
+      "trailing_36_month_return": 0.06748153292036865,
+      "trailing_36_month_volatility": 0.01792102329363323,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": false,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "stress_core_weights"
+    },
+    {
+      "mcd_weight": 0.01,
+      "weights": {
+        "BIL": 0.8500000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.14,
+        "MCD": 0.01
+      },
+      "full_60_month_return": 0.04750690507298224,
+      "full_60_month_volatility": 0.022945272303023432,
+      "full_60_month_feasible": false,
+      "trailing_36_month_return": 0.06539496974898186,
+      "trailing_36_month_volatility": 0.017190626381318422,
+      "trailing_36_month_feasible": true,
+      "financially_feasible": false,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "stress_core_weights"
+    },
+    {
+      "mcd_weight": 0.02,
+      "weights": {
+        "BIL": 0.8500000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.13000000000000003,
+        "MCD": 0.02
+      },
+      "full_60_month_return": 0.04661965790297585,
+      "full_60_month_volatility": 0.022356758439555723,
+      "full_60_month_feasible": false,
+      "trailing_36_month_return": 0.06330840657759508,
+      "trailing_36_month_volatility": 0.016634209470678195,
+      "trailing_36_month_feasible": false,
+      "financially_feasible": false,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "stress_core_weights"
+    },
+    {
+      "mcd_weight": 0.03,
+      "weights": {
+        "BIL": 0.8500000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.12000000000000002,
+        "MCD": 0.03
+      },
+      "full_60_month_return": 0.04573241073296944,
+      "full_60_month_volatility": 0.021898362299503663,
+      "full_60_month_feasible": false,
+      "trailing_36_month_return": 0.061221843406208294,
+      "trailing_36_month_volatility": 0.01626963256769809,
+      "trailing_36_month_feasible": false,
+      "financially_feasible": false,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "stress_core_weights"
+    },
+    {
+      "mcd_weight": 0.04,
+      "weights": {
+        "BIL": 0.8500000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.11000000000000001,
+        "MCD": 0.04
+      },
+      "full_60_month_return": 0.044845163562963045,
+      "full_60_month_volatility": 0.021578377869685358,
+      "full_60_month_feasible": false,
+      "trailing_36_month_return": 0.05913528023482151,
+      "trailing_36_month_volatility": 0.016109925291651343,
+      "trailing_36_month_feasible": false,
+      "financially_feasible": false,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "stress_core_weights"
+    },
+    {
+      "mcd_weight": 0.05,
+      "weights": {
+        "BIL": 0.8500000000000001,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VT": 0.10000000000000002,
+        "MCD": 0.05
+      },
+      "full_60_month_return": 0.043957916392956646,
+      "full_60_month_volatility": 0.021403013997669963,
+      "full_60_month_feasible": false,
+      "trailing_36_month_return": 0.05704871706343472,
+      "trailing_36_month_volatility": 0.016161162450716717,
+      "trailing_36_month_feasible": false,
+      "financially_feasible": false,
+      "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+      "allocation_case": "stress_core_weights"
+    }
+  ],
+  "mandate_evidence_blockers": [
+    "look-through issuer exposure",
+    "portfolio NAV",
+    "current holdings",
+    "liquidity/redemption terms",
+    "turnover/trade data",
+    "loss-provision definition",
+    "verified transaction costs"
+  ]
+}

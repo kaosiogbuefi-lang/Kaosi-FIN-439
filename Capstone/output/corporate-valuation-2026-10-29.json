@@ -1,0 +1,502 @@
+{
+  "component": "corporate_fcff",
+  "decision_cutoff": "2026-10-29",
+  "valuation_timing": {
+    "valuation_date": "2026-10-29",
+    "first_future_cash_flow_date": "2026-12-31",
+    "stub_days": 63,
+    "stub_year_fraction": 0.1726027397260274,
+    "convention": "remaining_calendar_year_stub_then_full_fiscal_years",
+    "description": "FY2026 FCFF is multiplied by the 63/365 remaining-calendar-year fraction and discounted for 63/365 years. FY2027-FY2030 full-year FCFF is discounted at 1+63/365 through 4+63/365 years.",
+    "limitation": "No cutoff-compliant reported October 29 operating or balance-sheet data and no disclosed Q4 FCFF forecast are available; the FY2026 stub is a time-apportioned analyst estimate, not reported interim FCFF."
+  },
+  "decision_grade": false,
+  "evidence_status": "provisional_with_blockers",
+  "evidence_blockers": [
+    "707.641531M is a June 30 point-in-time common-share proxy, not an exact October 29 fully diluted share count.",
+    "4.05% is a historical accounting cost-of-debt proxy, not a forward marginal borrowing cost.",
+    "$38.3B debt fair value is from June 30 and is stale relative to the October 29 decision date.",
+    "Lease and non-operating-asset bridge scope remains an explicit research limitation."
+  ],
+  "historical_inputs": {
+    "revenue_2025": 26885.0,
+    "operating_income_2025": 12393.0,
+    "net_ppe_2025": 28241.0,
+    "ppe_depreciation_2025": 1600.0,
+    "cash_2026q2": 822.0,
+    "debt_fair_value_2026q2": 38300.0,
+    "debt_carrying_2026q2": 39863.0,
+    "shares_2026q2": 707.641531,
+    "market_price_2026_10_29": 257.38,
+    "tax_rate_guidance_midpoint": 0.22
+  },
+  "market_price_evidence": {
+    "cutoff_date": "2026-10-29",
+    "field": "quote.close",
+    "provider_unadjusted_close": 257.3800048828125,
+    "valuation_price_rounded_usd": 257.38,
+    "rounding": "Rounded to two decimal USD cents from the archived provider value."
+  },
+  "wacc": {
+    "market_equity": 182132.77724877998,
+    "debt_fair_value": 38300.0,
+    "equity_weight": 0.8262508848365382,
+    "debt_weight": 0.1737491151634618,
+    "cost_of_equity": 0.06668009761680936,
+    "after_tax_debt_cost": 0.03159,
+    "wacc": 0.060583224204889236,
+    "wacc_method": "calculated_capm_market_value_wacc"
+  },
+  "bridge_policy": {
+    "debt_fair_value": 38300.0,
+    "cash_and_equivalents": 822.0,
+    "operating_cash_required": 822.0,
+    "operating_lease_liabilities": 0.0,
+    "non_operating_assets": 0.0,
+    "lease_liabilities_included_in_debt": false,
+    "notes": [
+      "All reported cash is treated as operating cash because no supported excess-cash policy is available.",
+      "Operating lease liabilities are excluded to avoid double counting lease costs included in EBIT.",
+      "No verified non-operating asset value is added."
+    ]
+  },
+  "scenarios": {
+    "base": {
+      "scenario": "base",
+      "valuation_timing": {
+        "valuation_date": "2026-10-29",
+        "first_future_cash_flow_date": "2026-12-31",
+        "stub_days": 63,
+        "stub_year_fraction": 0.1726027397260274,
+        "convention": "remaining_calendar_year_stub_then_full_fiscal_years",
+        "description": "FY2026 FCFF is multiplied by the 63/365 remaining-calendar-year fraction and discounted for 63/365 years. FY2027-FY2030 full-year FCFF is discounted at 1+63/365 through 4+63/365 years.",
+        "limitation": "No cutoff-compliant reported October 29 operating or balance-sheet data and no disclosed Q4 FCFF forecast are available; the FY2026 stub is a time-apportioned analyst estimate, not reported interim FCFF."
+      },
+      "stub_cash_flow_multiplier": 1.0,
+      "rows": [
+        {
+          "year": 2026,
+          "revenue": 27960.4,
+          "operating_margin": 0.461,
+          "operating_income": 12889.744400000001,
+          "nopat": 10054.000632000001,
+          "depreciation": 1600.0,
+          "capex": 3800.0,
+          "nwc_investment": 8.603200000000012,
+          "full_year_fcff": 7845.397432000002,
+          "fcff": 1354.1370910027401,
+          "cash_flow_fraction": 0.1726027397260274,
+          "discount_period": 0.1726027397260274,
+          "cash_flow_period": "FY2026 remaining stub (Oct. 30-Dec. 31)",
+          "beginning_ppe": 28241.0,
+          "ending_ppe": 30441.0,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2027,
+          "revenue": 29078.816000000003,
+          "operating_margin": 0.461,
+          "operating_income": 13405.334176000002,
+          "nopat": 10456.160657280003,
+          "depreciation": 1724.641478701179,
+          "capex": 4000.0,
+          "nwc_investment": 8.94732800000001,
+          "full_year_fcff": 8171.854807981183,
+          "fcff": 8171.854807981183,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 1.1726027397260275,
+          "cash_flow_period": "FY2027 full year",
+          "beginning_ppe": 30441.0,
+          "ending_ppe": 32716.358521298822,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2028,
+          "revenue": 30096.57456,
+          "operating_margin": 0.461,
+          "operating_income": 13874.520872160001,
+          "nopat": 10822.126280284801,
+          "depreciation": 1853.5524108239126,
+          "capex": 3900.0,
+          "nwc_investment": 8.142068479999987,
+          "full_year_fcff": 8767.536622628715,
+          "fcff": 8767.536622628715,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 2.1726027397260275,
+          "cash_flow_period": "FY2028 full year",
+          "beginning_ppe": 32716.358521298822,
+          "ending_ppe": 34762.806110474914,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2029,
+          "revenue": 30999.4717968,
+          "operating_margin": 0.461,
+          "operating_income": 14290.756498324801,
+          "nopat": 11146.790068693344,
+          "depreciation": 1969.494344278172,
+          "capex": 3800.0,
+          "nwc_investment": 7.2231778943999965,
+          "full_year_fcff": 9309.061235077115,
+          "fcff": 9309.061235077115,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 3.1726027397260275,
+          "cash_flow_period": "FY2029 full year",
+          "beginning_ppe": 34762.806110474914,
+          "ending_ppe": 36593.31176619674,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2030,
+          "revenue": 31774.45859172,
+          "operating_margin": 0.461,
+          "operating_income": 14648.02541078292,
+          "nopat": 11425.459820410679,
+          "depreciation": 2073.202040505463,
+          "capex": 3700.0,
+          "nwc_investment": 6.199894359359983,
+          "full_year_fcff": 9792.46196655678,
+          "fcff": 9792.46196655678,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 4.1726027397260275,
+          "cash_flow_period": "FY2030 full year",
+          "beginning_ppe": 36593.31176619674,
+          "ending_ppe": 38220.109725691276,
+          "ppe_rollforward_gap": 0.0
+        }
+      ],
+      "wacc": 0.060583224204889236,
+      "terminal_growth": 0.025,
+      "pv_explicit": 32069.136777968848,
+      "terminal_value": 282078.80932671495,
+      "pv_terminal": 220689.84713748217,
+      "enterprise_value": 252758.983915451,
+      "terminal_value_contribution": 0.8731236521005477,
+      "bridge": {
+        "debt_fair_value": 38300.0,
+        "reported_cash": 822.0,
+        "required_operating_cash": 822.0,
+        "excess_cash": 0.0,
+        "operating_lease_liabilities_deducted": 0.0,
+        "non_operating_assets": 0.0,
+        "equity_value": 214458.983915451,
+        "reconciliation_gap": 0.0
+      },
+      "shares_proxy": 707.641531,
+      "per_share": 303.0616131480997
+    },
+    "conservative": {
+      "scenario": "conservative",
+      "valuation_timing": {
+        "valuation_date": "2026-10-29",
+        "first_future_cash_flow_date": "2026-12-31",
+        "stub_days": 63,
+        "stub_year_fraction": 0.1726027397260274,
+        "convention": "remaining_calendar_year_stub_then_full_fiscal_years",
+        "description": "FY2026 FCFF is multiplied by the 63/365 remaining-calendar-year fraction and discounted for 63/365 years. FY2027-FY2030 full-year FCFF is discounted at 1+63/365 through 4+63/365 years.",
+        "limitation": "No cutoff-compliant reported October 29 operating or balance-sheet data and no disclosed Q4 FCFF forecast are available; the FY2026 stub is a time-apportioned analyst estimate, not reported interim FCFF."
+      },
+      "stub_cash_flow_multiplier": 1.0,
+      "rows": [
+        {
+          "year": 2026,
+          "revenue": 27691.55,
+          "operating_margin": 0.45,
+          "operating_income": 12461.1975,
+          "nopat": 9719.734050000001,
+          "depreciation": 1600.0,
+          "capex": 3900.0,
+          "nwc_investment": 8.065499999999993,
+          "full_year_fcff": 7411.668550000001,
+          "fcff": 1279.2742976712332,
+          "cash_flow_fraction": 0.1726027397260274,
+          "discount_period": 0.1726027397260274,
+          "cash_flow_period": "FY2026 remaining stub (Oct. 30-Dec. 31)",
+          "beginning_ppe": 28241.0,
+          "ending_ppe": 30541.0,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2027,
+          "revenue": 28383.838749999995,
+          "operating_margin": 0.45,
+          "operating_income": 12772.727437499998,
+          "nopat": 9962.727401249998,
+          "depreciation": 1730.3070004603235,
+          "capex": 4100.0,
+          "nwc_investment": 6.922887499999961,
+          "full_year_fcff": 7586.111514210322,
+          "fcff": 7586.111514210322,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 1.1726027397260275,
+          "cash_flow_period": "FY2027 full year",
+          "beginning_ppe": 30541.0,
+          "ending_ppe": 32910.69299953968,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2028,
+          "revenue": 28951.515524999995,
+          "operating_margin": 0.45,
+          "operating_income": 13028.181986249998,
+          "nopat": 10161.981949275,
+          "depreciation": 1864.5624729741683,
+          "capex": 4000.0,
+          "nwc_investment": 5.676767749999999,
+          "full_year_fcff": 8020.867654499168,
+          "fcff": 8020.867654499168,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 2.1726027397260275,
+          "cash_flow_period": "FY2028 full year",
+          "beginning_ppe": 32910.69299953968,
+          "ending_ppe": 35046.13052656551,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2029,
+          "revenue": 29530.545835499997,
+          "operating_margin": 0.45,
+          "operating_income": 13288.745625975,
+          "nopat": 10365.2215882605,
+          "depreciation": 1985.546150720754,
+          "capex": 3900.0,
+          "nwc_investment": 5.790303105000021,
+          "full_year_fcff": 8444.977435876255,
+          "fcff": 8444.977435876255,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 3.1726027397260275,
+          "cash_flow_period": "FY2029 full year",
+          "beginning_ppe": 35046.13052656551,
+          "ending_ppe": 36960.58437584476,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2030,
+          "revenue": 30121.156752209998,
+          "operating_margin": 0.45,
+          "operating_income": 13554.520538494498,
+          "nopat": 10572.526020025709,
+          "depreciation": 2094.0099501204495,
+          "capex": 3800.0,
+          "nwc_investment": 5.906109167100003,
+          "full_year_fcff": 8860.62986097906,
+          "fcff": 8860.62986097906,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 4.1726027397260275,
+          "cash_flow_period": "FY2030 full year",
+          "beginning_ppe": 36960.58437584476,
+          "ending_ppe": 38666.574425724306,
+          "ppe_rollforward_gap": 0.0
+        }
+      ],
+      "wacc": 0.060583224204889236,
+      "terminal_growth": 0.02,
+      "pv_explicit": 29345.201590977133,
+      "terminal_value": 222698.9756301771,
+      "pv_terminal": 174232.8784172269,
+      "enterprise_value": 203578.08000820404,
+      "terminal_value_contribution": 0.8558528423600686,
+      "bridge": {
+        "debt_fair_value": 38300.0,
+        "reported_cash": 822.0,
+        "required_operating_cash": 822.0,
+        "excess_cash": 0.0,
+        "operating_lease_liabilities_deducted": 0.0,
+        "non_operating_assets": 0.0,
+        "equity_value": 165278.08000820404,
+        "reconciliation_gap": 0.0
+      },
+      "shares_proxy": 707.641531,
+      "per_share": 233.5618710431568
+    },
+    "optimistic": {
+      "scenario": "optimistic",
+      "valuation_timing": {
+        "valuation_date": "2026-10-29",
+        "first_future_cash_flow_date": "2026-12-31",
+        "stub_days": 63,
+        "stub_year_fraction": 0.1726027397260274,
+        "convention": "remaining_calendar_year_stub_then_full_fiscal_years",
+        "description": "FY2026 FCFF is multiplied by the 63/365 remaining-calendar-year fraction and discounted for 63/365 years. FY2027-FY2030 full-year FCFF is discounted at 1+63/365 through 4+63/365 years.",
+        "limitation": "No cutoff-compliant reported October 29 operating or balance-sheet data and no disclosed Q4 FCFF forecast are available; the FY2026 stub is a time-apportioned analyst estimate, not reported interim FCFF."
+      },
+      "stub_cash_flow_multiplier": 1.0,
+      "rows": [
+        {
+          "year": 2026,
+          "revenue": 28229.25,
+          "operating_margin": 0.47,
+          "operating_income": 13267.7475,
+          "nopat": 10348.84305,
+          "depreciation": 1600.0,
+          "capex": 3700.0,
+          "nwc_investment": 8.0655,
+          "full_year_fcff": 8240.777549999999,
+          "fcff": 1422.3807826027396,
+          "cash_flow_fraction": 0.1726027397260274,
+          "discount_period": 0.1726027397260274,
+          "cash_flow_period": "FY2026 remaining stub (Oct. 30-Dec. 31)",
+          "beginning_ppe": 28241.0,
+          "ending_ppe": 30341.0,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2027,
+          "revenue": 29499.566249999996,
+          "operating_margin": 0.47,
+          "operating_income": 13864.796137499998,
+          "nopat": 10814.540987249999,
+          "depreciation": 1718.9759569420346,
+          "capex": 3800.0,
+          "nwc_investment": 7.621897499999977,
+          "full_year_fcff": 8725.895046692034,
+          "fcff": 8725.895046692034,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 1.1726027397260275,
+          "cash_flow_period": "FY2027 full year",
+          "beginning_ppe": 30341.0,
+          "ending_ppe": 32422.024043057965,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2028,
+          "revenue": 30679.548899999998,
+          "operating_margin": 0.47,
+          "operating_income": 14419.387982999999,
+          "nopat": 11247.12262674,
+          "depreciation": 1836.8768269145123,
+          "capex": 3700.0,
+          "nwc_investment": 7.079895900000011,
+          "full_year_fcff": 9376.919557754512,
+          "fcff": 9376.919557754512,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 2.1726027397260275,
+          "cash_flow_period": "FY2028 full year",
+          "beginning_ppe": 32422.024043057965,
+          "ending_ppe": 34285.14721614345,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2029,
+          "revenue": 31753.333111499996,
+          "operating_margin": 0.47,
+          "operating_income": 14924.066562404998,
+          "nopat": 11640.771918675899,
+          "depreciation": 1942.432475685334,
+          "capex": 3600.0,
+          "nwc_investment": 6.442705268999991,
+          "full_year_fcff": 9976.761689092233,
+          "fcff": 9976.761689092233,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 3.1726027397260275,
+          "cash_flow_period": "FY2029 full year",
+          "beginning_ppe": 34285.14721614345,
+          "ending_ppe": 35942.71474045812,
+          "ppe_rollforward_gap": 0.0
+        },
+        {
+          "year": 2030,
+          "revenue": 32705.933104844997,
+          "operating_margin": 0.47,
+          "operating_income": 15371.788559277147,
+          "nopat": 11989.995076236175,
+          "depreciation": 2036.3423244478945,
+          "capex": 3500.0,
+          "nwc_investment": 5.715599960070001,
+          "full_year_fcff": 10520.621800723999,
+          "fcff": 10520.621800723999,
+          "cash_flow_fraction": 1.0,
+          "discount_period": 4.1726027397260275,
+          "cash_flow_period": "FY2030 full year",
+          "beginning_ppe": 35942.71474045812,
+          "ending_ppe": 37406.37241601023,
+          "ppe_rollforward_gap": 0.0
+        }
+      ],
+      "wacc": 0.060583224204889236,
+      "terminal_growth": 0.025,
+      "pv_explicit": 34313.813079321975,
+      "terminal_value": 303053.96957986726,
+      "pv_terminal": 237100.17204278507,
+      "enterprise_value": 271413.985122107,
+      "terminal_value_contribution": 0.8735738946396426,
+      "bridge": {
+        "debt_fair_value": 38300.0,
+        "reported_cash": 822.0,
+        "required_operating_cash": 822.0,
+        "excess_cash": 0.0,
+        "operating_lease_liabilities_deducted": 0.0,
+        "non_operating_assets": 0.0,
+        "equity_value": 233113.98512210703,
+        "reconciliation_gap": 0.0
+      },
+      "shares_proxy": 707.641531,
+      "per_share": 329.4238324207501
+    }
+  },
+  "decision_scenario": "conservative",
+  "ai_scenario_trace": null,
+  "market_price": 257.38,
+  "conservative_intrinsic_value": 233.5618710431568,
+  "margin_of_safety": -0.10197781363226946,
+  "implied_market_price_downside": -0.0925407139515238,
+  "margin_of_safety_thresholds": {
+    "10%": false,
+    "20%": false,
+    "30%": false
+  },
+  "eligibility_status": "insufficient_evidence",
+  "eligibility_reasons": [
+    "707.641531M is a June 30 point-in-time common-share proxy, not an exact October 29 fully diluted share count.",
+    "4.05% is a historical accounting cost-of-debt proxy, not a forward marginal borrowing cost.",
+    "$38.3B debt fair value is from June 30 and is stale relative to the October 29 decision date.",
+    "Lease and non-operating-asset bridge scope remains an explicit research limitation.",
+    "Conservative intrinsic value does not meet even the proposed 10% margin-of-safety threshold."
+  ],
+  "reverse_dcf_uniform_growth_shift": -0.024807333154603844,
+  "sensitivity": {
+    "wacc_terminal_growth_per_share": {
+      "5.5583%": {
+        "2.0%": 308.27479622546974,
+        "2.5%": 361.82827823362305,
+        "3.0%": 436.3148066706619
+      },
+      "6.0583%": {
+        "2.0%": 263.3046333244411,
+        "2.5%": 303.0616131480997,
+        "3.0%": 355.8181967928961
+      },
+      "6.5583%": {
+        "2.0%": 228.2052635524872,
+        "2.5%": 258.7807387891939,
+        "3.0%": 297.94887978902887
+      }
+    },
+    "operating_margin_per_share": {
+      "45.0%": 293.0577258578139,
+      "46.1%": 303.0616131480997,
+      "47.0%": 311.24661184015173
+    },
+    "share_count_proxy_per_share": {
+      "-2%": 310.3055183706679,
+      "+0%": 303.0616131480997,
+      "+2%": 296.14042529581235
+    },
+    "pre_tax_debt_cost": {
+      "-1%": {
+        "wacc": 0.05922798110661423,
+        "per_share": 317.2934604923066
+      },
+      "+0%": {
+        "wacc": 0.060583224204889236,
+        "per_share": 303.0616131480997
+      },
+      "+1%": {
+        "wacc": 0.061938467303164234,
+        "per_share": 289.87450071073727
+      }
+    }
+  },
+  "known_answer_per_share": 27.49737039819684,
+  "timing_known_answer_enterprise_value": 1001.1357187078718
+}

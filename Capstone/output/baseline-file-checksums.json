@@ -1,0 +1,228 @@
+{
+  "generated_at_utc": "2026-12-10T16:57:24.231257+00:00",
+  "scope": "Files listed below are the material local code, processed data, source archives, assumptions, and AI correction record used to reproduce the frozen baseline. Credentials, virtual environments, caches, and unlisted historical comparison records are excluded.",
+  "files": [
+    {
+      "path": "src/corporate/fcff_engine.py",
+      "category": "corporate calculation code",
+      "bytes": 30844,
+      "sha256": "235728a0df85a7ee5bc5dd290b1f60d8f90b975a06005ccea0b429ea215b4ceb"
+    },
+    {
+      "path": "src/corporate/market_data_controls.py",
+      "category": "market cutoff control",
+      "bytes": 2198,
+      "sha256": "3e1c4321bff56ac14e84a72ed646917e210c89658d47f44701c9476849808559"
+    },
+    {
+      "path": "src/corporate/run_corporate_valuation.py",
+      "category": "corporate output entry point",
+      "bytes": 3802,
+      "sha256": "5998770946a6ab7104ce7b433ff17be39d84a31b4505b9e80257e5cdf6ac01e7"
+    },
+    {
+      "path": "src/investment/portfolio_engine.py",
+      "category": "investment calculation code",
+      "bytes": 19252,
+      "sha256": "c55e0eb4338812ef9ae3fb696336a9e9d340722414d3f78bbd60e47dea9b383c"
+    },
+    {
+      "path": "src/investment/run_investment_integration.py",
+      "category": "investment and integration output entry point",
+      "bytes": 4425,
+      "sha256": "bbc5b4e6e12e69237654fc6d3b89561c241238bceec65fe4fd4ad45fbbb3a204"
+    },
+    {
+      "path": "src/integration/eligibility.py",
+      "category": "integration gate code",
+      "bytes": 3869,
+      "sha256": "92f1a92568bfdde1943d63a0a3c69ed9e1237bbfdc001759b3fb6a3484e30688"
+    },
+    {
+      "path": "src/robustness_analysis.py",
+      "category": "robustness calculation code",
+      "bytes": 15719,
+      "sha256": "a7994a28dac7a42821cc6c758d469471de3b7e76344d7ca0d49abe9da65d2623"
+    },
+    {
+      "path": "research/run_financial_robustness_analysis.py",
+      "category": "robustness output entry point",
+      "bytes": 4436,
+      "sha256": "6a5d58d55a9c787369d591668f7d92452b405dadd0af22fa168c1a64fcb5ab52"
+    },
+    {
+      "path": "research/build_price_dataset.py",
+      "category": "processed market-data transformation",
+      "bytes": 5210,
+      "sha256": "572e41869dd50edea7a04b069120934f741aa26f5f5a99e15d596b6d669870ee"
+    },
+    {
+      "path": "research/verify_reproduction_data.py",
+      "category": "publication-safe data-bundle validator",
+      "bytes": 14931,
+      "sha256": "9788f6f3318ac2add2974e3c6eab8ef2d8b54fa2f76f610914803df1be38204f"
+    },
+    {
+      "path": "data/README.md",
+      "category": "data acquisition and reproduction instructions",
+      "bytes": 6367,
+      "sha256": "78623f0f91704e8c4b47f11a5b66bd7c173176a9310e85bbc3eb2b878714df3c"
+    },
+    {
+      "path": "src/ai/workflow.py",
+      "category": "AI scenario guard and offline correction pathway",
+      "bytes": 13031,
+      "sha256": "c7d3f2d1ea46081b3ef0c6fdf87694160c2cf5f86a80b40a892d6c2084f7d2f0"
+    },
+    {
+      "path": "requirements.txt",
+      "category": "runtime dependency specification",
+      "bytes": 45,
+      "sha256": "170046b332aab0f69fe26f928fdca9d2833cca6a3c95b1150176c6a150143551"
+    },
+    {
+      "path": "data/processed/monthly-adjusted-prices-2021-09_to_2026-09.csv",
+      "category": "processed price dataset",
+      "bytes": 5154,
+      "sha256": "be0707589bcf069908267095032b19c09cc313bd0f9f1cce6e174af010e37dce"
+    },
+    {
+      "path": "data/processed/meridian-aligned-monthly-adjusted-prices-2021-09_to_2026-09.csv",
+      "category": "processed Meridian universe price dataset",
+      "bytes": 4357,
+      "sha256": "a8797f4cb7c2376f3503d8d9bbba8ca28962153e63eda818720cb65007635e9d"
+    },
+    {
+      "path": "data/processed/monthly-adjusted-returns-2021-10_to_2026-09.csv",
+      "category": "processed return dataset",
+      "bytes": 6108,
+      "sha256": "aed88bae2e155e6f8c957f75e41b082e053ce7d5e7f87531fe1fb06bf9c2b210"
+    },
+    {
+      "path": "data/processed/mcd-beta-monthly-results.json",
+      "category": "processed beta calculation",
+      "bytes": 787,
+      "sha256": "768aa9b902a61458f062e6daac52f95f81cad9fb172c8d42e1eb3722973c4262"
+    },
+    {
+      "path": "research/input-ledger.csv",
+      "category": "material-input ledger",
+      "bytes": 38847,
+      "sha256": "bc2bc92dda5cceeb533692b157b65d80ff848bd2ffb72a984675809af52a7a10"
+    },
+    {
+      "path": "research/corporate-source-cards.md",
+      "category": "corporate source cards",
+      "bytes": 12716,
+      "sha256": "bf6fded25a786cc623c4f3c9fe458fb0a8d9b8044a828f249af94d8394c3eb84"
+    },
+    {
+      "path": "research/corporate-forecast-assumptions.md",
+      "category": "corporate forecast assumptions",
+      "bytes": 4571,
+      "sha256": "37bad63099fceabcb782d311c04be0c6a13f3c473919eb56bf7e500839e33b73"
+    },
+    {
+      "path": "research/wacc-reconciliation.md",
+      "category": "WACC method and sources",
+      "bytes": 5646,
+      "sha256": "64c19611e99093cb3d27b2223001708b5a553edd8b8543e16a6013cb95a01af2"
+    },
+    {
+      "path": "research/share-count-reconciliation.md",
+      "category": "share-count method and limitations",
+      "bytes": 3414,
+      "sha256": "89a53dab41a7a804ad7971ff2d2429293ffc76281de0e21424ee904e1ae25755"
+    },
+    {
+      "path": "research/committee-decision-framework.md",
+      "category": "committee decision framework",
+      "bytes": 4205,
+      "sha256": "b62b97f737ef51adffa768bd0548dff7c268f21cefc12345cf766906dfe39b64"
+    },
+    {
+      "path": "research/independent-audit-remediation.md",
+      "category": "audit-remediation record",
+      "bytes": 3213,
+      "sha256": "6a54576f8fc585308119d2d63d321928b0492a0cce1804b336f7d5a71d21d3f6"
+    },
+    {
+      "path": "research/source-publication-review.md",
+      "category": "source-publication review",
+      "bytes": 7079,
+      "sha256": "b87b5fc1549ee1c143c22e964eb4de3c7201fa378da37ffe7ce962ad68c06332"
+    },
+    {
+      "path": "output/ai-proposal-review-and-correction-2026-12-09.json",
+      "category": "preserved AI correction record",
+      "bytes": 45501,
+      "sha256": "a32db4c1c42e8b0346f10ceff9f38fead9239165c0cb16ff80e87255510dc4e0"
+    },
+    {
+      "path": "data/raw/yahoo-BIL-monthly-adjusted-2021-09_to_2026-09.json",
+      "category": "raw completed-month market-data archive",
+      "bytes": 7900,
+      "sha256": "b07e8e6743e3d7ba12e01736d23b0e14c6d1b5a1fda212ad437c37f71dfe55f4"
+    },
+    {
+      "path": "data/raw/yahoo-IEF-monthly-adjusted-2021-09_to_2026-09.json",
+      "category": "raw completed-month market-data archive",
+      "bytes": 7868,
+      "sha256": "e917f78a02185b1f8fc8477a58dc71a601bced47233a193f3b9c4b49ae05ddae"
+    },
+    {
+      "path": "data/raw/yahoo-LQD-monthly-adjusted-2021-09_to_2026-09.json",
+      "category": "raw completed-month market-data archive",
+      "bytes": 8156,
+      "sha256": "43d42cb1badcae533b652e6856f41b788fcaf592f8bd0884517a0b3fcec84395"
+    },
+    {
+      "path": "data/raw/yahoo-MCD-monthly-adjusted-2021-09_to_2026-09.json",
+      "category": "raw completed-month market-data archive",
+      "bytes": 7712,
+      "sha256": "1654c822eebc4eab9254c1f744d8202de34ab8b0c1ae93a5fd9c99826e8f584e"
+    },
+    {
+      "path": "data/raw/yahoo-SPY-monthly-adjusted-2021-09_to_2026-09.json",
+      "category": "raw completed-month market-data archive",
+      "bytes": 7947,
+      "sha256": "e131281bbd87238e150308d01f8215f366aae4c326c0db988b79b5f34e621035"
+    },
+    {
+      "path": "data/raw/yahoo-VT-monthly-adjusted-2021-09_to_2026-09.json",
+      "category": "raw completed-month market-data archive",
+      "bytes": 7993,
+      "sha256": "35b07691f22c051de1a8255e6fe28b198aea2ea1513cabb4c3ce978c7f396b65"
+    },
+    {
+      "path": "data/raw/yahoo-MCD-daily-2026-10-29.json",
+      "category": "raw MCD valuation-price archive",
+      "bytes": 1417,
+      "sha256": "d1b4696677c3c7e5da2c047187db5af2dc2f5bf80579c4c70c766308eada9a98"
+    },
+    {
+      "path": "data/raw/alfred-dgs10-vintage-2026-10-29.csv",
+      "category": "raw risk-free-rate archive",
+      "bytes": 269228,
+      "sha256": "8a9e5a870e7128be789391873b374ebf71abc33823a2f0f30788fcd1b03ca8fd"
+    },
+    {
+      "path": "data/raw/damodaran-blog-october-2026.html",
+      "category": "raw ERP evidence archive",
+      "bytes": 273531,
+      "sha256": "c6d9bb09ee726150fe74fae2242ebf7c62d725d8a49ac2bb64670a021e15311a"
+    },
+    {
+      "path": "data/raw/mcd-20251231-10k-filed-2026-02-20.html",
+      "category": "raw SEC 10-K archive",
+      "bytes": 2182371,
+      "sha256": "b5d43678e13aa2c14d6c0b6d0cb585277af8f13ecfe08fd7d7c0dfc5bddf521a"
+    },
+    {
+      "path": "data/raw/mcd-20260630-10q-filed-2026-08-07.html",
+      "category": "raw SEC 10-Q archive",
+      "bytes": 1521987,
+      "sha256": "3251b58f3cee191d924095deb5d7739f289eb7658f73dfb4b26ec08333b99129"
+    }
+  ]
+}

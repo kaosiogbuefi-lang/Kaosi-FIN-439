@@ -1,0 +1,18 @@
+{
+  "coverage_start": "2021-09",
+  "coverage_end": "2026-09",
+  "price_observations": 61,
+  "return_observations": 60,
+  "beta": 0.4372999355894422,
+  "r_squared": 0.14567407104777724,
+  "covariance_mcd_spy": 0.0008795104239058482,
+  "variance_spy": 0.0020112292555459557,
+  "raw_sha256": {
+    "BIL": "b07e8e6743e3d7ba12e01736d23b0e14c6d1b5a1fda212ad437c37f71dfe55f4",
+    "IEF": "e917f78a02185b1f8fc8477a58dc71a601bced47233a193f3b9c4b49ae05ddae",
+    "LQD": "43d42cb1badcae533b652e6856f41b788fcaf592f8bd0884517a0b3fcec84395",
+    "VT": "35b07691f22c051de1a8255e6fe28b198aea2ea1513cabb4c3ce978c7f396b65",
+    "MCD": "1654c822eebc4eab9254c1f744d8202de34ab8b0c1ae93a5fd9c99826e8f584e",
+    "SPY": "e131281bbd87238e150308d01f8215f366aae4c326c0db988b79b5f34e621035"
+  }
+}

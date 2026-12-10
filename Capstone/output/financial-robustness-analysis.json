@@ -1,0 +1,999 @@
+{
+  "component": "financial_robustness_analysis",
+  "decision_cutoff": "2026-10-29",
+  "market_data_control": {
+    "selected_unadjusted_close": 257.3800048828125,
+    "engine_market_price": 257.38,
+    "market_price_evidence": {
+      "cutoff_date": "2026-10-29",
+      "field": "quote.close",
+      "provider_unadjusted_close": 257.3800048828125,
+      "valuation_price_rounded_usd": 257.38,
+      "rounding": "Rounded to two decimal USD cents from the archived provider value."
+    },
+    "post_cutoff_rows_excluded": true
+  },
+  "corporate": {
+    "baseline": {
+      "scenario": "Baseline",
+      "rationale": "Current corrected October 29 convention.",
+      "wacc": 0.060583224204889236,
+      "calculated_capm_wacc": 0.060583224204889236,
+      "direct_wacc_shock_basis_points": 0.0,
+      "discount_rate_method": "calculated_capm_market_value_wacc",
+      "stub_cash_flow_multiplier": 1.0,
+      "discount_periods": [
+        0.1726027397260274,
+        1.1726027397260275,
+        2.1726027397260275,
+        3.1726027397260275,
+        4.1726027397260275
+      ],
+      "conservative_intrinsic_value": 233.5618710431568,
+      "base_intrinsic_value": 303.0616131480997,
+      "margin_of_safety": -0.10197781363226946,
+      "terminal_value_contribution": 0.8558528423600686,
+      "valuation_screen_pass": false,
+      "corporate_evidence_gate": "provisional_with_blockers",
+      "corporate_eligibility": "insufficient_evidence",
+      "permitted_mcd_allocation": 0.0,
+      "financial_action": {
+        "action": "defer MCD satellite",
+        "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+      },
+      "system_recommendation": {
+        "status": "revise",
+        "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+      },
+      "implementation_approval": false
+    },
+    "sensitivities": [
+      {
+        "scenario": "Baseline",
+        "rationale": "Current corrected October 29 convention.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 233.5618710431568,
+        "base_intrinsic_value": 303.0616131480997,
+        "margin_of_safety": -0.10197781363226946,
+        "terminal_value_contribution": 0.8558528423600686,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "WACC +50 bp",
+        "rationale": "Direct 50 bp discount-rate sensitivity; CAPM inputs and capital weights are held constant.",
+        "wacc": 0.06558322420488924,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 50.0,
+        "discount_rate_method": "direct_discount_rate_sensitivity",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 201.7995518549076,
+        "base_intrinsic_value": 258.7807387891939,
+        "margin_of_safety": -0.2754240415016101,
+        "terminal_value_contribution": 0.8398968238606007,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "WACC -50 bp",
+        "rationale": "Direct 50 bp discount-rate sensitivity; CAPM inputs and capital weights are held constant.",
+        "wacc": 0.05558322420488924,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": -50.0,
+        "discount_rate_method": "direct_discount_rate_sensitivity",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 274.2557362797891,
+        "base_intrinsic_value": 361.82827823362305,
+        "margin_of_safety": 0.06153284707442874,
+        "terminal_value_contribution": 0.8721792517277241,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Terminal growth 1.5%",
+        "rationale": "Lower perpetual-growth stress below the 2.0% conservative baseline.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 205.47998042438311,
+        "base_intrinsic_value": 232.26949810856115,
+        "margin_of_safety": -0.2525794457855526,
+        "terminal_value_contribution": 0.8402601179891621,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Operating margin 44%",
+        "rationale": "One-point analyst-defined downside to the 45% conservative margin.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 225.87845022417724,
+        "base_intrinsic_value": 303.0616131480997,
+        "margin_of_safety": -0.1394623955696458,
+        "terminal_value_contribution": 0.856021775966435,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Revenue growth -100 bp",
+        "rationale": "Uniform five-year downside to conservative revenue growth.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 217.908824585216,
+        "base_intrinsic_value": 303.0616131480997,
+        "margin_of_safety": -0.1811361953326874,
+        "terminal_value_contribution": 0.853649672220998,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Stub FCFF estimate 50/63",
+        "rationale": "Illustrative remaining-FY2026 FCFF estimate at 50/63 of the baseline stub. The valuation date and discount periods remain fixed.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 0.7936507936507936,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 233.19260100658326,
+        "base_intrinsic_value": 302.67073352671565,
+        "margin_of_safety": -0.10372284064336115,
+        "terminal_value_contribution": 0.8569528185391917,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Stub FCFF estimate 76/63",
+        "rationale": "Illustrative remaining-FY2026 FCFF estimate at 76/63 of the baseline stub. The valuation date and discount periods remain fixed.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.2063492063492063,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 233.93114107973028,
+        "base_intrinsic_value": 303.4524927694838,
+        "margin_of_safety": -0.10023829581662104,
+        "terminal_value_contribution": 0.8547556863980748,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Debt fair value +$50M",
+        "rationale": "Half of the $0.1B reporting increment around the $38.3B disclosure.",
+        "wacc": 0.06057664926407828,
+        "calculated_capm_wacc": 0.06057664926407828,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 233.53813739226337,
+        "base_intrinsic_value": 303.05738298927236,
+        "margin_of_safety": -0.10208980372096803,
+        "terminal_value_contribution": 0.8558740659981051,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "PP&E depreciation -$50M",
+        "rationale": "Half of the $0.1B reporting increment around the $1.6B disclosure.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 231.79225303402845,
+        "base_intrinsic_value": 301.0934370989355,
+        "margin_of_safety": -0.11039086350403228,
+        "terminal_value_contribution": 0.8558977014377455,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Shares +2%",
+        "rationale": "Dilution/staleness sensitivity around the June point-in-time share proxy.",
+        "wacc": 0.060682337300260944,
+        "calculated_capm_wacc": 0.060682337300260944,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 228.29055488910438,
+        "base_intrinsic_value": 296.14042529581235,
+        "margin_of_safety": -0.12742290247192334,
+        "terminal_value_contribution": 0.8555329869510033,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "All cash treated as excess",
+        "rationale": "Illustrative bridge alternative. It is not supported by an excess-cash study.",
+        "wacc": 0.060583224204889236,
+        "calculated_capm_wacc": 0.060583224204889236,
+        "direct_wacc_shock_basis_points": 0.0,
+        "discount_rate_method": "calculated_capm_market_value_wacc",
+        "stub_cash_flow_multiplier": 1.0,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 234.7234761270732,
+        "base_intrinsic_value": 304.22321823201617,
+        "margin_of_safety": -0.09652431979433164,
+        "terminal_value_contribution": 0.8558528423600686,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      },
+      {
+        "scenario": "Combined adverse",
+        "rationale": "Direct WACC +100 bp, 1.5% terminal growth, 44% margin, growth -100 bp, a 50/63 stub-FCFF estimate, +$50M debt, -$50M PP&E depreciation, and +2% shares. Discount periods remain fixed.",
+        "wacc": 0.07067584710926887,
+        "calculated_capm_wacc": 0.06067584710926887,
+        "direct_wacc_shock_basis_points": 100.0,
+        "discount_rate_method": "direct_discount_rate_sensitivity",
+        "stub_cash_flow_multiplier": 0.7936507936507936,
+        "discount_periods": [
+          0.1726027397260274,
+          1.1726027397260275,
+          2.1726027397260275,
+          3.1726027397260275,
+          4.1726027397260275
+        ],
+        "conservative_intrinsic_value": 136.76706109375925,
+        "base_intrinsic_value": 174.58849228939604,
+        "margin_of_safety": -0.8818858718003436,
+        "terminal_value_contribution": 0.8081328680427269,
+        "valuation_screen_pass": false,
+        "corporate_evidence_gate": "provisional_with_blockers",
+        "corporate_eligibility": "insufficient_evidence",
+        "permitted_mcd_allocation": 0.0,
+        "financial_action": {
+          "action": "defer MCD satellite",
+          "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+        },
+        "system_recommendation": {
+          "status": "revise",
+          "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+        },
+        "implementation_approval": false
+      }
+    ],
+    "reversal_thresholds": {
+      "margin_of_safety_requirement": 0.2,
+      "maximum_eligible_market_price": 186.84949683452544,
+      "minimum_eligible_intrinsic_value": 321.72499999999997,
+      "market_price_change_required": -0.27403257116121904,
+      "intrinsic_value_change_required": 0.37747226704033676,
+      "holding_other_inputs_constant": true
+    },
+    "largest_value_effects": [
+      {
+        "scenario": "Combined adverse",
+        "absolute_value_change": 96.79480994939755
+      },
+      {
+        "scenario": "WACC -50 bp",
+        "absolute_value_change": 40.69386523663232
+      },
+      {
+        "scenario": "WACC +50 bp",
+        "absolute_value_change": 31.762319188249194
+      },
+      {
+        "scenario": "Terminal growth 1.5%",
+        "absolute_value_change": 28.081890618773684
+      },
+      {
+        "scenario": "Revenue growth -100 bp",
+        "absolute_value_change": 15.653046457940803
+      },
+      {
+        "scenario": "Operating margin 44%",
+        "absolute_value_change": 7.683420818979556
+      },
+      {
+        "scenario": "Shares +2%",
+        "absolute_value_change": 5.271316154052414
+      },
+      {
+        "scenario": "PP&E depreciation -$50M",
+        "absolute_value_change": 1.7696180091283509
+      },
+      {
+        "scenario": "All cash treated as excess",
+        "absolute_value_change": 1.1616050839164132
+      },
+      {
+        "scenario": "Stub FCFF estimate 50/63",
+        "absolute_value_change": 0.3692700365735391
+      },
+      {
+        "scenario": "Stub FCFF estimate 76/63",
+        "absolute_value_change": 0.36927003657348223
+      },
+      {
+        "scenario": "Debt fair value +$50M",
+        "absolute_value_change": 0.023733650893433378
+      }
+    ],
+    "stub_baseline_fraction": 0.1726027397260274,
+    "baseline_calculated_wacc": 0.060583224204889236
+  },
+  "portfolio": {
+    "allocations": [
+      {
+        "window": "base",
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4
+        },
+        "expected_return": 0.0691465515747965,
+        "volatility": 0.060377429292747975,
+        "return_headroom": 0.0041465515747965,
+        "reserve_headroom": 0.5700000000000001,
+        "uniform_cost_break_even_basis_points": 41.46551574796501,
+        "individual_return_break_even_changes": {
+          "BIL": -0.006910919291327499,
+          "IEF": null,
+          "LQD": null,
+          "VT": -0.010366378936991251
+        }
+      },
+      {
+        "window": "stress",
+        "weights": {
+          "BIL": 0.8500000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.15000000000000002
+        },
+        "expected_return": 0.06748153292036865,
+        "volatility": 0.01792102329363323,
+        "return_headroom": 0.002481532920368651,
+        "reserve_headroom": 0.8200000000000001,
+        "uniform_cost_break_even_basis_points": 24.81532920368651,
+        "individual_return_break_even_changes": {
+          "BIL": -0.0029194504945513535,
+          "IEF": null,
+          "LQD": null,
+          "VT": -0.01654355280245767
+        }
+      }
+    ],
+    "jointly_feasible_range": {
+      "lower": {
+        "stress_blend": 0.0,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4
+        }
+      },
+      "upper": {
+        "stress_blend": 0.19,
+        "weights": {
+          "BIL": 0.6475000000000002,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.3525000000000001
+        }
+      },
+      "method": "1% blend grid; every reported endpoint meets the simplified return and reserve constraints in both windows."
+    },
+    "practical_buffer": {
+      "analyst_proposed_return_buffer": 0.0025,
+      "jointly_feasible_with_buffer": [
+        {
+          "stress_blend": 0.0,
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.4
+          },
+          "minimum_return_headroom": 0.0041465515747965
+        },
+        {
+          "stress_blend": 0.01,
+          "weights": {
+            "BIL": 0.6025,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.3975
+          },
+          "minimum_return_headroom": 0.003939027581478419
+        },
+        {
+          "stress_blend": 0.02,
+          "weights": {
+            "BIL": 0.6050000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.395
+          },
+          "minimum_return_headroom": 0.003731503588160351
+        },
+        {
+          "stress_blend": 0.03,
+          "weights": {
+            "BIL": 0.6075,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.3925
+          },
+          "minimum_return_headroom": 0.003523979594842269
+        },
+        {
+          "stress_blend": 0.04,
+          "weights": {
+            "BIL": 0.6100000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.39
+          },
+          "minimum_return_headroom": 0.0033164556015241875
+        },
+        {
+          "stress_blend": 0.05,
+          "weights": {
+            "BIL": 0.6125,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.3875
+          },
+          "minimum_return_headroom": 0.003108931608206106
+        },
+        {
+          "stress_blend": 0.06,
+          "weights": {
+            "BIL": 0.6150000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.385
+          },
+          "minimum_return_headroom": 0.002901407614888024
+        },
+        {
+          "stress_blend": 0.07,
+          "weights": {
+            "BIL": 0.6175,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.3825
+          },
+          "minimum_return_headroom": 0.0026938836215699563
+        }
+      ],
+      "note": "A 25 bp buffer is an analyst research control, not a mandate requirement.",
+      "search_domain": "0% through 100% stress blend in 1% increments"
+    },
+    "portfolio_stresses": [
+      {
+        "scenario": "Base allocation under -50 bp uniform return estimates",
+        "reference_metrics": {
+          "expected_return": 0.0641465515747965,
+          "volatility": 0.060377429292747975,
+          "reserve_eligible_weight": 0.6000000000000001
+        },
+        "reference_feasible": false,
+        "reoptimized": {
+          "weights": {
+            "BIL": 0.55,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.45
+          },
+          "expected_return": 0.06829703144115808,
+          "volatility": 0.06776462470557221,
+          "reserve_eligible_weight": 0.55
+        }
+      },
+      {
+        "scenario": "Base allocation under -100 bp uniform return estimates",
+        "reference_metrics": {
+          "expected_return": 0.05914655157479651,
+          "volatility": 0.060377429292747975,
+          "reserve_eligible_weight": 0.6000000000000001
+        },
+        "reference_feasible": false,
+        "reoptimized": {
+          "weights": {
+            "BIL": 0.5,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.5
+          },
+          "expected_return": 0.06744751130751965,
+          "volatility": 0.07515626397262189,
+          "reserve_eligible_weight": 0.5
+        }
+      },
+      {
+        "scenario": "Base allocation with 25% higher off-diagonal covariance",
+        "reference_metrics": {
+          "expected_return": 0.0691465515747965,
+          "volatility": 0.0605342390191272,
+          "reserve_eligible_weight": 0.6000000000000001
+        },
+        "reference_feasible": true,
+        "reoptimized": {
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.4
+          },
+          "expected_return": 0.0691465515747965,
+          "volatility": 0.0605342390191272,
+          "reserve_eligible_weight": 0.6000000000000001
+        }
+      }
+    ],
+    "transaction_cost_sensitivity": [
+      {
+        "cost_basis_points": 0,
+        "base_allocation": {
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.4
+          },
+          "expected_return": 0.0691465515747965,
+          "volatility": 0.060377429292747975,
+          "reserve_eligible_weight": 0.6000000000000001
+        },
+        "stress_allocation": {
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.15000000000000002
+          },
+          "expected_return": 0.06748153292036865,
+          "volatility": 0.01792102329363323,
+          "reserve_eligible_weight": 0.8500000000000001
+        },
+        "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+      },
+      {
+        "cost_basis_points": 10,
+        "base_allocation": {
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.4
+          },
+          "expected_return": 0.0681465515747965,
+          "volatility": 0.060377429292747975,
+          "reserve_eligible_weight": 0.6000000000000001
+        },
+        "stress_allocation": {
+          "weights": {
+            "BIL": 0.8500000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.15000000000000002
+          },
+          "expected_return": 0.06648153292036864,
+          "volatility": 0.01792102329363323,
+          "reserve_eligible_weight": 0.8500000000000001
+        },
+        "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+      },
+      {
+        "cost_basis_points": 25,
+        "base_allocation": {
+          "weights": {
+            "BIL": 0.6000000000000001,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.4
+          },
+          "expected_return": 0.0666465515747965,
+          "volatility": 0.060377429292747975,
+          "reserve_eligible_weight": 0.6000000000000001
+        },
+        "stress_allocation": {
+          "weights": {
+            "BIL": 0.8,
+            "IEF": 0.0,
+            "LQD": 0.05,
+            "VT": 0.15000000000000002
+          },
+          "expected_return": 0.06521996012623718,
+          "volatility": 0.020812160798479997,
+          "reserve_eligible_weight": 0.8
+        },
+        "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+      },
+      {
+        "cost_basis_points": 50,
+        "base_allocation": {
+          "weights": {
+            "BIL": 0.55,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.45
+          },
+          "expected_return": 0.06829703144115808,
+          "volatility": 0.06776462470557221,
+          "reserve_eligible_weight": 0.55
+        },
+        "stress_allocation": {
+          "weights": {
+            "BIL": 0.8,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.2
+          },
+          "expected_return": 0.07042212287191334,
+          "volatility": 0.023729838116062878,
+          "reserve_eligible_weight": 0.8
+        },
+        "note": "Illustrative overlay only; adjusted-price returns may already include fund expenses and trading costs are unverified."
+      }
+    ],
+    "baseline_instability": {
+      "largest_weight_change": 0.25,
+      "threshold": 0.25,
+      "triggered": true
+    },
+    "satellite_jointly_feasible": [
+      {
+        "mcd_weight": 0.0,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4,
+          "MCD": 0.0
+        },
+        "full_60_month_return": 0.0691465515747965,
+        "full_60_month_volatility": 0.060377429292747975,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.1071844826780921,
+        "trailing_36_month_volatility": 0.04704155981370454,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.01,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.39,
+          "MCD": 0.01
+        },
+        "full_60_month_return": 0.0682593044047901,
+        "full_60_month_volatility": 0.05965421488332402,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.10509791950670531,
+        "trailing_36_month_volatility": 0.04622529476504697,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.02,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.38,
+          "MCD": 0.02
+        },
+        "full_60_month_return": 0.0673720572347837,
+        "full_60_month_volatility": 0.058976192105812834,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.10301135633531852,
+        "trailing_36_month_volatility": 0.045469463735190445,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.03,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.37,
+          "MCD": 0.03
+        },
+        "full_60_month_return": 0.06648481006477731,
+        "full_60_month_volatility": 0.05834493648868433,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.10092479316393174,
+        "trailing_36_month_volatility": 0.0447771271795914,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      },
+      {
+        "mcd_weight": 0.04,
+        "weights": {
+          "BIL": 0.6000000000000001,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.36000000000000004,
+          "MCD": 0.04
+        },
+        "full_60_month_return": 0.06559756289477092,
+        "full_60_month_volatility": 0.05776198134626619,
+        "full_60_month_feasible": true,
+        "trailing_36_month_return": 0.09883822999254496,
+        "trailing_36_month_volatility": 0.04415127217181845,
+        "trailing_36_month_feasible": true,
+        "financially_feasible": true,
+        "research_note": "Joint feasibility requires the same VT-funded MCD allocation to pass the simplified return and reserve rules in both the 60-month and trailing-36-month estimates.",
+        "allocation_case": "base_core_weights"
+      }
+    ],
+    "actual_permitted_mcd_weight": 0.0
+  },
+  "integration": {
+    "actual_permitted_mcd_weight": 0.0,
+    "financial_action": {
+      "action": "defer MCD satellite",
+      "reason": "The deterministic corporate gate permits no MCD allocation; conditional scenarios are research-only."
+    },
+    "system_recommendation": {
+      "status": "revise",
+      "reason": "Corporate eligibility is insufficient_evidence; MCD is forced to 0.0%.; Corporate evidence is incomplete/provisional; MCD is forced to 0.0%."
+    },
+    "implementation_approval": false
+  },
+  "stop_conditions": [
+    {
+      "condition": "25-point allocation instability",
+      "triggered": true,
+      "response": "Do not treat a single-window allocation as robust; use joint-window review."
+    },
+    {
+      "condition": "20% conservative MOS",
+      "triggered": true,
+      "response": "Do not use valuation as satellite support."
+    },
+    {
+      "condition": "Corporate evidence incomplete",
+      "triggered": true,
+      "response": "Keep direct MCD allocation at zero until shares, debt cost, debt value, and bridge scope are verified."
+    },
+    {
+      "condition": "Mandate and issuer evidence incomplete",
+      "triggered": true,
+      "response": "Block implementation until issuer look-through, holdings, NAV, liquidity, turnover, loss rule, and costs are evidenced."
+    }
+  ]
+}

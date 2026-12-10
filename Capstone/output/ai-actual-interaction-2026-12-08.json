@@ -1,0 +1,57 @@
+{
+  "classification": "actual_purdue_ai_interaction_human_review_pending",
+  "source_evidence": {
+    "source_id": "SEC-10Q-2026Q2",
+    "path": "data/raw/mcd-20260630-10q-filed-2026-08-07.html",
+    "publication_date": "2026-08-07",
+    "financial_period": "quarter and six months ended 2026-06-30",
+    "description": "McDonald's Q2 2026 Form 10-Q filed August 7, 2026",
+    "exact_excerpts": [
+      "Operating margin is defined as operating income as a percent of total revenues.",
+      "The Company expects 2026 operating margin percent to be in the mid-to-high 40% range."
+    ]
+  },
+  "prompt_exact": "You are a constrained financial-disclosure analyst. Use only the supplied archived filing text. Do not use outside knowledge or information after 2026-10-29. Return one JSON object and no markdown. You may propose only operating_margin or revenue_growth_year_1. Quote an exact supporting excerpt. A proposal is not an approval or a statement of financial correctness.\nCurrent conservative assumptions: {\"operating_margin\": 0.45, \"revenue_growth_year_1\": 0.03}\nRequired JSON shape: {\"affected_assumption\": \"operating_margin or revenue_growth_year_1\", \"current_assumption\": \"numeric current conservative scenario value\", \"financial_period\": \"period stated in source\", \"financial_rationale\": \"brief evidence-linked rationale\", \"proposed_value\": \"numeric proposed scenario value\", \"source_id\": \"SEC-10Q-2026Q2\", \"supporting_excerpt\": \"exact excerpt copied from supplied source\", \"uncertainty_limitations\": \"brief limitations\", \"units\": \"percent_of_revenue or percent\"}\nSource identifier: SEC-10Q-2026Q2\nSupplied filing text:\nExact filing excerpt: \"Operating margin is defined as operating income as a percent of total revenues.\"\n\nExact filing excerpt: \"The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.\"",
+  "human_approval": {
+    "status": "pending_user_review",
+    "note": "No AI finding is applied automatically."
+  },
+  "timestamp_utc": "2026-12-08T20:14:41.082532+00:00",
+  "endpoint": "https://genai.rcac.purdue.edu/api/chat/completions",
+  "requested_model": "gpt-oss:120b",
+  "raw_response": "{\"id\":\"chatcmpl-bad67f8399276c50\",\"created\":1796760879,\"model\":\"gpt-oss:120b\",\"object\":\"chat.completion\",\"system_fingerprint\":\"vllm-0.30.0-d47cbb96\",\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"{\\n  \\\"affected_assumption\\\": \\\"operating_margin\\\",\\n  \\\"current_assumption\\\": \\\"0.45\\\",\\n  \\\"financial_period\\\": \\\"2026\\\",\\n  \\\"financial_rationale\\\": \\\"Management guidance indicates the operating margin for 2026 will be in the mid-to-high 40% range, suggesting a value modestly above the current 45% conservative assumption.\\\",\\n  \\\"proposed_value\\\": \\\"0.46\\\",\\n  \\\"source_id\\\": \\\"SEC-10Q-2026Q2\\\",\\n  \\\"supporting_excerpt\\\": \\\"The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.\\\",\\n  \\\"uncertainty_limitations\\\": \\\"Guidance is qualitative; exact midpoint is not disclosed, so the proposed 46% is an estimate within the indicated range.\\\",\\n  \\\"units\\\": \\\"percent\\\"\\n}\",\"role\":\"assistant\",\"reasoning_content\":\"We need to produce JSON with fields accordingly. We have current conservative assumptions: operating_margin 0.45 (i.e., 45%). The source says \\\"The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.\\\" That suggests maybe 45-48%? Mid-to-high 40% range; we can propose 0.46 (46%) as a slight increase. Provide rationale.\\n\\nWe must quote exact supporting excerpt. Provide uncertainty limitations.\\n\\nAlso note that we can propose operating_margin or revenue_growth_year_1. Since only info about operating margin, we propose operating_margin.\\n\\nNeed financial_period: likely 2026 operating margin percent. So period: \\\"2026\\\". Provide as \\\"2026\\\". Provide units: \\\"percent\\\". current_assumption as \\\"0.45\\\". proposed_value numeric maybe \\\"0.46\\\". Provide source_id \\\"SEC-10Q-2026Q2\\\". Provide supporting excerpt exactly: \\\"The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.\\\"\\n\\nLet's construct JSON.\",\"provider_specific_fields\":{\"refusal\":null,\"reasoning\":\"We need to produce JSON with fields accordingly. We have current conservative assumptions: operating_margin 0.45 (i.e., 45%). The source says \\\"The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.\\\" That suggests maybe 45-48%? Mid-to-high 40% range; we can propose 0.46 (46%) as a slight increase. Provide rationale.\\n\\nWe must quote exact supporting excerpt. Provide uncertainty limitations.\\n\\nAlso note that we can propose operating_margin or revenue_growth_year_1. Since only info about operating margin, we propose operating_margin.\\n\\nNeed financial_period: likely 2026 operating margin percent. So period: \\\"2026\\\". Provide as \\\"2026\\\". Provide units: \\\"percent\\\". current_assumption as \\\"0.45\\\". proposed_value numeric maybe \\\"0.46\\\". Provide source_id \\\"SEC-10Q-2026Q2\\\". Provide supporting excerpt exactly: \\\"The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.\\\"\\n\\nLet's construct JSON.\"}},\"provider_specific_fields\":{\"token_ids\":null,\"stop_reason\":null,\"routed_experts\":null}}],\"usage\":{\"completion_tokens\":405,\"prompt_tokens\":344,\"total_tokens\":749,\"completion_tokens_details\":{\"reasoning_tokens\":0}}}",
+  "model_identifier": "gpt-oss:120b",
+  "response_content_exact": "{\n  \"affected_assumption\": \"operating_margin\",\n  \"current_assumption\": \"0.45\",\n  \"financial_period\": \"2026\",\n  \"financial_rationale\": \"Management guidance indicates the operating margin for 2026 will be in the mid-to-high 40% range, suggesting a value modestly above the current 45% conservative assumption.\",\n  \"proposed_value\": \"0.46\",\n  \"source_id\": \"SEC-10Q-2026Q2\",\n  \"supporting_excerpt\": \"The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.\",\n  \"uncertainty_limitations\": \"Guidance is qualitative; exact midpoint is not disclosed, so the proposed 46% is an estimate within the indicated range.\",\n  \"units\": \"percent\"\n}",
+  "proposal": {
+    "affected_assumption": "operating_margin",
+    "current_assumption": "0.45",
+    "financial_period": "2026",
+    "financial_rationale": "Management guidance indicates the operating margin for 2026 will be in the mid-to-high 40% range, suggesting a value modestly above the current 45% conservative assumption.",
+    "proposed_value": "0.46",
+    "source_id": "SEC-10Q-2026Q2",
+    "supporting_excerpt": "The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.",
+    "uncertainty_limitations": "Guidance is qualitative; exact midpoint is not disclosed, so the proposed 46% is an estimate within the indicated range.",
+    "units": "percent"
+  },
+  "validation": {
+    "valid": false,
+    "status": "rejected",
+    "errors": [
+      "Units must be percent_of_revenue for operating_margin.",
+      "current_assumption must be a finite number.",
+      "proposed_value must be a finite number."
+    ],
+    "finding": {
+      "affected_assumption": "operating_margin",
+      "current_assumption": "0.45",
+      "financial_period": "2026",
+      "financial_rationale": "Management guidance indicates the operating margin for 2026 will be in the mid-to-high 40% range, suggesting a value modestly above the current 45% conservative assumption.",
+      "proposed_value": "0.46",
+      "source_id": "SEC-10Q-2026Q2",
+      "supporting_excerpt": "The Company expects 2026 operating margin percent to be in the mid-to-high 40% range.",
+      "uncertainty_limitations": "Guidance is qualitative; exact midpoint is not disclosed, so the proposed 46% is an estimate within the indicated range.",
+      "units": "percent"
+    },
+    "validation_note": "Citation matching is necessary but not sufficient evidence of financial correctness; human approval is required."
+  }
+}

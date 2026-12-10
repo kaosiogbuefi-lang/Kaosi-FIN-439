@@ -1,0 +1,89 @@
+{
+  "component": "valuation_timing_correction",
+  "timestamp_utc": "2026-12-10T05:07:00.758088+00:00",
+  "decision_cutoff": "2026-10-29",
+  "classification": "ordinary valuation correction; not the official locked changed-input test",
+  "preserved_records": [
+    "output/ai-actual-interaction-2026-12-08.json",
+    "output/ai-corrective-interaction-2026-12-08.json",
+    "output/ai-proposal-review-and-correction-2026-12-09.json",
+    "docs/locked-changed-input-record.md"
+  ],
+  "before": {
+    "valuation_timing": null,
+    "scenario_values_per_share": {
+      "base": 294.74391960479716,
+      "conservative": 228.06735208335508,
+      "optimistic": 320.2897801778411
+    },
+    "conservative": {
+      "pv_explicit": 33733.35933277472,
+      "pv_terminal": 165956.57086660672,
+      "terminal_value_contribution": 0.8310713049020876,
+      "enterprise_value": 199689.93019938143,
+      "equity_value": 161389.93019938143,
+      "intrinsic_value_per_share": 228.06735208335508
+    },
+    "reverse_dcf_uniform_growth_shift": -0.021028216660488402,
+    "margin_of_safety": -0.12852627808793782,
+    "corporate_eligibility": "insufficient_evidence",
+    "permitted_mcd_allocation": 0.0,
+    "financial_action": "defer MCD satellite",
+    "system_recommendation": "revise"
+  },
+  "after": {
+    "valuation_timing": {
+      "valuation_date": "2026-10-29",
+      "first_future_cash_flow_date": "2026-12-31",
+      "stub_days": 63,
+      "stub_year_fraction": 0.1726027397260274,
+      "convention": "remaining_calendar_year_stub_then_full_fiscal_years",
+      "description": "FY2026 FCFF is multiplied by the 63/365 remaining-calendar-year fraction and discounted for 63/365 years. FY2027-FY2030 full-year FCFF is discounted at 1+63/365 through 4+63/365 years.",
+      "limitation": "No cutoff-compliant reported October 29 operating or balance-sheet data and no disclosed Q4 FCFF forecast are available; the FY2026 stub is a time-apportioned analyst estimate, not reported interim FCFF."
+    },
+    "scenario_values_per_share": {
+      "base": 303.0616131480997,
+      "conservative": 233.5618710431568,
+      "optimistic": 329.4238324207501
+    },
+    "conservative": {
+      "pv_explicit": 29345.201590977133,
+      "pv_terminal": 174232.8784172269,
+      "terminal_value_contribution": 0.8558528423600686,
+      "enterprise_value": 203578.08000820404,
+      "equity_value": 165278.08000820404,
+      "intrinsic_value_per_share": 233.5618710431568
+    },
+    "reverse_dcf_uniform_growth_shift": -0.024807333154603844,
+    "margin_of_safety": -0.10197781363226946,
+    "corporate_eligibility": "insufficient_evidence",
+    "permitted_mcd_allocation": 0.0,
+    "financial_action": "defer MCD satellite",
+    "system_recommendation": "revise"
+  },
+  "ai_downside_stress": {
+    "classification": "analyst_defined_first_year_operating_margin_stress_not_management_guidance",
+    "input": {
+      "original": 0.45,
+      "stress": 0.44,
+      "units": "percent_of_revenue",
+      "years_two_to_five": "unchanged"
+    },
+    "before": {
+      "full_year_fcff": 7195.674459999999,
+      "intrinsic_value_per_share": 227.77955671428668,
+      "margin_of_safety": -0.1299521507228253,
+      "corporate_eligibility": "insufficient_evidence",
+      "permitted_mcd_allocation": 0.0
+    },
+    "after": {
+      "full_year_fcff": 7195.674459999999,
+      "fcff": 1241.9931259726027,
+      "intrinsic_value_per_share": 233.5097195021988,
+      "margin_of_safety": -0.10222392690414936,
+      "corporate_eligibility": "insufficient_evidence",
+      "permitted_mcd_allocation": 0.0
+    }
+  },
+  "portfolio_results_preserved": true
+}
