@@ -24,8 +24,8 @@
 
 The original prediction is preserved verbatim in
 `docs/locked-changed-input-prediction-2026-12-10.md`. The previous historical
-market-price prediction is preserved separately in
-`docs/locked-changed-input-record.md`.
+market-price prediction is preserved in the historical GitHub commit
+[`b0849a049fab1672e79c68a5c49e5c554589c670`](https://github.com/kaosiogbuefi-lang/Kaosi-FIN-439/blob/b0849a049fab1672e79c68a5c49e5c554589c670/Capstone/docs/locked-changed-input-record.md).
 
 ## Execution boundary
 
