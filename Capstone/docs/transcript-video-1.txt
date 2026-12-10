@@ -1,0 +1,140 @@
+Video 1 — YouTube caption transcript
+Lightly corrected terminology; timestamps and spoken content retained. Audio not independently verified.
+
+[00:00:01.920 --> 00:00:06.879] Hello. So this is video one for Capstone
+[00:00:05.359 --> 00:00:10.000] project.
+[00:00:06.879 --> 00:00:12.320] Um this is my
+[00:00:10.000 --> 00:00:14.480] capstone project the meridian integrated
+[00:00:12.320 --> 00:00:16.960] financial decision system. Throughout
+[00:00:14.480 --> 00:00:19.439] this project I use ChatGPT and Codex to
+[00:00:16.960 --> 00:00:22.640] assist with research organization code
+[00:00:19.439 --> 00:00:25.439] development testing and documentation. I
+[00:00:22.640 --> 00:00:28.160] also use Purdue GenAI Studio to
+[00:00:25.439 --> 00:00:30.800] analyze financial disclosures and Google
+[00:00:28.160 --> 00:00:34.760] Gemini to independently evaluate an AI
+[00:00:30.800 --> 00:00:34.760] generated financial interpretation.
+[00:00:34.960 --> 00:00:39.440] Um I take responsibility for the
+[00:00:37.520 --> 00:00:41.520] analysis assumptions and financial
+[00:00:39.440 --> 00:00:43.200] decisions. This project is for
+[00:00:41.520 --> 00:00:46.800] educational purposes and is not
+[00:00:43.200 --> 00:00:50.079] investment advice.
+[00:00:46.800 --> 00:00:52.000] So here is the app that was built. Um my
+[00:00:50.079 --> 00:00:53.760] goal for this project was to combine the
+[00:00:52.000 --> 00:00:55.920] corporate valuation model from project
+[00:00:53.760 --> 00:00:58.000] one with the portfolio optimization
+[00:00:55.920 --> 00:01:00.879] model from project 2 into one financial
+[00:00:58.000 --> 00:01:03.359] decision system. Um instead of simply
+[00:01:00.879 --> 00:01:05.680] combining the two applications, I wanted
+[00:01:03.359 --> 00:01:08.320] the corporate valuation to actually
+[00:01:05.680 --> 00:01:11.840] influence whether an investment could
+[00:01:08.320 --> 00:01:13.280] enter the portfolio. I used ChatGPT to help
+[00:01:11.840 --> 00:01:15.840] break down the financial requirements
+[00:01:13.280 --> 00:01:18.640] and identify weaknesses in my previous
+[00:01:15.840 --> 00:01:20.880] projects. And I use Codex through VS
+[00:01:18.640 --> 00:01:24.320] code studio to
+[00:01:20.880 --> 00:01:26.400] um to repair the pine the python imp
+[00:01:24.320 --> 00:01:28.240] implementation
+[00:01:26.400 --> 00:01:31.040] um develop the Streamlit interface and
+[00:01:28.240 --> 00:01:32.640] create automated tests.
+[00:01:31.040 --> 00:01:34.560] So one important part of this process
+[00:01:32.640 --> 00:01:36.400] was making sure that the AI generated
+[00:01:34.560 --> 00:01:40.960] code produced financially reasonable
+[00:01:36.400 --> 00:01:45.000] results rather than just accepting code
+[00:01:40.960 --> 00:01:45.000] just because it ran successfully.
+[00:01:48.240 --> 00:01:54.880] So beyond using AI to build application,
+[00:01:52.320 --> 00:01:57.200] I also wanted generative um AI to
+[00:01:54.880 --> 00:01:59.759] perform a specific financial research
+[00:01:57.200 --> 00:02:04.240] task
+[00:01:59.759 --> 00:02:09.360] um within the system. So I use Perurdue
+[00:02:04.240 --> 00:02:12.000] Gen AI Studio specifically the gpt-oss 120
+[00:02:09.360 --> 00:02:14.800] billion parameter model to interpret an
+[00:02:12.000 --> 00:02:16.720] archive McDonald's quarterly disclosure.
+[00:02:14.800 --> 00:02:18.879] So management stated that it expected
+[00:02:16.720 --> 00:02:22.800] his 2026 operating margin to be in the
+[00:02:18.879 --> 00:02:25.520] mid to high 40% range. So with um my
+[00:02:22.800 --> 00:02:27.680] valuation I assumed a 45% operating
+[00:02:25.520 --> 00:02:30.319] margin. um I kind of just wanted to see
+[00:02:27.680 --> 00:02:32.959] whether the disclosure
+[00:02:30.319 --> 00:02:36.080] provided enough evidence to challenge
+[00:02:32.959 --> 00:02:38.000] that assumption. So this is a task where
+[00:02:36.080 --> 00:02:39.519] generative AI can be useful because it
+[00:02:38.000 --> 00:02:43.200] involves interpreting qualitative
+[00:02:39.519 --> 00:02:46.239] financial language rather than simply um
+[00:02:43.200 --> 00:02:49.360] performing a calculation.
+[00:02:46.239 --> 00:02:52.560] So the initial AI response proposed
+[00:02:49.360 --> 00:02:56.000] increasing the operating margin to 40
+[00:02:52.560 --> 00:02:58.239] from 45 to 46%. However, the response
+[00:02:56.000 --> 00:03:00.000] failed um the technical validation
+[00:02:58.239 --> 00:03:02.000] because it returned incorrect data types
+[00:03:00.000 --> 00:03:03.920] and units. More importantly, the
+[00:03:02.000 --> 00:03:07.680] management disclosure did not actually
+[00:03:03.920 --> 00:03:09.760] justify an exact 46% forecast.
+[00:03:07.680 --> 00:03:12.000] I then used a corrective prompt that
+[00:03:09.760 --> 00:03:14.000] required proper numerical formatting,
+[00:03:12.000 --> 00:03:16.239] correct units, and a clear distinction
+[00:03:14.000 --> 00:03:19.120] between reported facts and analysis
+[00:03:16.239 --> 00:03:21.920] assumptions.
+[00:03:19.120 --> 00:03:24.480] The second response proposed a 44%
+[00:03:21.920 --> 00:03:26.480] first-year operating margin. Although this
+[00:03:24.480 --> 00:03:27.680] response passed the technical checks,
+[00:03:26.480 --> 00:03:30.319] there was still a financial
+[00:03:27.680 --> 00:03:33.760] interpretation problem. Management had
+[00:03:30.319 --> 00:03:36.480] not explicitly explicitly forecast a 44%
+[00:03:33.760 --> 00:03:38.319] margin. As a result, I did not accept
+[00:03:36.480 --> 00:03:42.959] either number as a management backed
+[00:03:38.319 --> 00:03:45.360] forecast. Instead, I retained the 44% as
+[00:03:42.959 --> 00:03:50.080] a separate analysis
+[00:03:45.360 --> 00:03:51.599] um to find downside scenario.
+[00:03:50.080 --> 00:03:55.040] This demonstrated an important
+[00:03:51.599 --> 00:03:57.680] limitation of AI.
+[00:03:55.040 --> 00:04:01.840] Um, a response can be technically valid
+[00:03:57.680 --> 00:04:07.200] and still be financially misleading.
+[00:04:01.840 --> 00:04:11.159] So, just switching over to my um
+[00:04:07.200 --> 00:04:11.159] AI use document.
+[00:04:11.519 --> 00:04:14.799] So
+[00:04:13.200 --> 00:04:17.519] um to further evaluate the
+[00:04:14.799 --> 00:04:20.560] interpretation I provided the same
+[00:04:17.519 --> 00:04:23.440] management disclosure to Google Gemini.
+[00:04:20.560 --> 00:04:27.680] Um Gemini independently concluded that
+[00:04:23.440 --> 00:04:30.479] neither 46% nor 44% could be justified
+[00:04:27.680 --> 00:04:32.720] as an exact management backed forecast.
+[00:04:30.479 --> 00:04:37.479] It recommended keeping specific margin
+[00:04:32.720 --> 00:04:37.479] estimates as um
+[00:04:37.919 --> 00:04:43.600] as sorry as as an exact managementbacked
+[00:04:41.440 --> 00:04:45.520] forecast and they kind of just
+[00:04:43.600 --> 00:04:48.240] recommended keeping specific margin
+[00:04:45.520 --> 00:04:50.960] estimates as analyst assumptions and
+[00:04:48.240 --> 00:04:52.800] using sensitivity analysis to evaluate
+[00:04:50.960 --> 00:04:55.440] their effects.
+[00:04:52.800 --> 00:04:57.520] So this supported my fin my final
+[00:04:55.440 --> 00:04:59.120] treatment of the disclosure and
+[00:04:57.520 --> 00:05:01.520] reinforced the importance of
+[00:04:59.120 --> 00:05:05.479] distinguishing financial evidence from
+[00:05:01.520 --> 00:05:05.479] AI generated interpretations.
+[00:05:05.680 --> 00:05:11.960] So just going back to my app
+[00:05:08.960 --> 00:05:11.960] um
+[00:05:12.160 --> 00:05:18.240] sorry. So to control these risks, the
+[00:05:16.080 --> 00:05:21.680] application includes um deterministic
+[00:05:18.240 --> 00:05:24.560] validation checks for sources, dates,
+[00:05:21.680 --> 00:05:27.919] numerical bounds units, and permitted
+[00:05:24.560 --> 00:05:29.840] um financial assumptions. AI can't
+[00:05:27.919 --> 00:05:31.440] independently change the discount rate,
+[00:05:29.840 --> 00:05:33.680] portfolio constraints, or investment
+[00:05:31.440 --> 00:05:36.080] eligibility.
+[00:05:33.680 --> 00:05:38.240] Um, a scenario must pass validation and
+[00:05:36.080 --> 00:05:41.680] receive human approval before it can be
+[00:05:38.240 --> 00:05:43.520] applied through the approved AI pathway.
+[00:05:41.680 --> 00:05:44.960] Ultimately, the AI-assisted analysis
+[00:05:43.520 --> 00:05:48.000] did not change my final investor
+[00:05:44.960 --> 00:05:50.800] recommendation. McDonald's remains um
+[00:05:48.000 --> 00:05:53.759] ineligible for allocation and the
+[00:05:50.800 --> 00:05:55.520] permitted investment weight remains 0%.
+[00:05:53.759 --> 00:05:57.840] My biggest takeaway from this project is
+[00:05:55.520 --> 00:05:59.520] that AI can make financial research and
+[00:05:57.840 --> 00:06:02.400] application
+[00:05:59.520 --> 00:06:04.560] development more efficient, but it can't
+[00:06:02.400 --> 00:06:07.280] replace financial judgment. The analyst
+[00:06:04.560 --> 00:06:08.639] still needs to verify the evidence,
+[00:06:07.280 --> 00:06:11.360] challenge the assumptions, and take
+[00:06:08.639 --> 00:06:14.360] responsibility for the decision. Thank
+[00:06:11.360 --> 00:06:14.360] you.

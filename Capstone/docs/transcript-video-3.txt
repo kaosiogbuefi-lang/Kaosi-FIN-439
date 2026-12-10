@@ -1,0 +1,134 @@
+Video 3 — YouTube caption transcript
+Lightly corrected terminology; timestamps and spoken content retained. Audio not independently verified.
+Verification note: automatic captions contain ambiguous numerical readings; consult the video audio and published financial baseline before treating them as exact.
+
+[00:00:02.240 --> 00:00:09.760] Hello, this is video number three for
+[00:00:06.000 --> 00:00:11.280] the Capstone project. Um, as I've said
+[00:00:09.760 --> 00:00:13.840] before,
+[00:00:11.280 --> 00:00:16.320] I use ChatGPT and Codex to assist with
+[00:00:13.840 --> 00:00:18.960] development, analysis, testing, and
+[00:00:16.320 --> 00:00:21.039] documentation. I also use Purdue Gemini
+[00:00:18.960 --> 00:00:23.199] Studio and Google Gemini to evaluate
+[00:00:21.039 --> 00:00:25.920] financial disclosures.
+[00:00:23.199 --> 00:00:28.240] I remain responsible for the analysis,
+[00:00:25.920 --> 00:00:30.320] assumptions, and final recommendation.
+[00:00:28.240 --> 00:00:33.760] This project is for educational purposes
+[00:00:30.320 --> 00:00:37.520] and is not investment advice.
+[00:00:33.760 --> 00:00:40.559] All right. So the object the objective
+[00:00:37.520 --> 00:00:42.559] of this project was to determine whether
+[00:00:40.559 --> 00:00:45.600] McDonald's should be considered as a
+[00:00:42.559 --> 00:00:49.120] satellite investment alongside Meridian's
+[00:00:45.600 --> 00:00:52.079] existing ETF core. So my recommendation
+[00:00:49.120 --> 00:00:53.920] is to defer the McDonald's investment
+[00:00:52.079 --> 00:00:56.879] and revise the system before
+[00:00:53.920 --> 00:01:00.559] implementation. I also recommend
+[00:00:56.879 --> 00:01:02.320] continued research only.
+[00:01:00.559 --> 00:01:06.479] So going over to this corporate
+[00:01:02.320 --> 00:01:09.479] valuation page on the app. Um as of
+[00:01:06.479 --> 00:01:09.479] sorry
+[00:01:09.840 --> 00:01:16.240] as of um October 29th
+[00:01:13.520 --> 00:01:19.360] um the decision cut off
+[00:01:16.240 --> 00:01:21.119] um McDonald's was trading at
+[00:01:19.360 --> 00:01:24.560] um
+[00:01:21.119 --> 00:01:26.720] around $257 per share and using a
+[00:01:24.560 --> 00:01:30.000] discounted cash flow model with a WACC
+[00:01:26.720 --> 00:01:33.040] of approximately 6% I calculate these
+[00:01:30.000 --> 00:01:34.560] intrinsic values. The base valuation is
+[00:01:33.040 --> 00:01:37.759] $33.
+[00:01:34.560 --> 00:01:42.799] The conservative valuation is $233 and
+[00:01:37.759 --> 00:01:44.320] the optimistic valuation is $329.
+[00:01:42.799 --> 00:01:46.159] Although the base case suggests
+[00:01:44.320 --> 00:01:49.119] potential upside, the conservative
+[00:01:46.159 --> 00:01:51.920] valuation produces a negative margin of
+[00:01:49.119 --> 00:01:54.640] safety of 10.20%.
+[00:01:51.920 --> 00:01:57.119] And this fails my proposed 20% margin of
+[00:01:54.640 --> 00:01:59.280] safety requirement. Another concern is
+[00:01:57.119 --> 00:02:01.600] that approximately 80% of conservative
+[00:01:59.280 --> 00:02:03.840] enterprise value comes from terminal
+[00:02:01.600 --> 00:02:05.439] value and this makes the valuation
+[00:02:03.840 --> 00:02:07.920] highly dependent on long-term
+[00:02:05.439 --> 00:02:09.119] assumptions. So for those reasons, I
+[00:02:07.920 --> 00:02:11.680] would not recommend purchasing
+[00:02:09.119 --> 00:02:13.520] McDonald's based on the base valuation
+[00:02:11.680 --> 00:02:15.360] alone.
+[00:02:13.520 --> 00:02:20.120] So, switching over to this portfolio
+[00:02:15.360 --> 00:02:20.120] analysis page. Um,
+[00:02:29.599 --> 00:02:36.400] okay. Um, so
+[00:02:34.160 --> 00:02:39.840] the Meridian core portfolio consists of
+[00:02:36.400 --> 00:02:43.519] the four eligible ETFs. As I said before,
+[00:02:39.840 --> 00:02:46.480] um the model recommends 60% BIL and 40%
+[00:02:43.519 --> 00:02:48.800] VT producing an estimated annual return
+[00:02:46.480 --> 00:02:51.920] of 6.9%
+[00:02:48.800 --> 00:02:57.200] and a volatility of 6%.
+[00:02:51.920 --> 00:03:01.440] So under the stress window the um
+[00:02:57.200 --> 00:03:05.840] the model the allocation changes to 85%
+[00:03:01.440 --> 00:03:08.319] BIL and 15% VT with an estimated return
+[00:03:05.840 --> 00:03:12.080] of 6.75%
+[00:03:08.319 --> 00:03:14.000] and a volatility of 1.79%.
+[00:03:12.080 --> 00:03:16.159] The main concern is a 25 percentage
+[00:03:14.000 --> 00:03:17.920] point change between these allocations.
+[00:03:16.159 --> 00:03:19.760] And this triggers a system stability
+[00:03:17.920 --> 00:03:24.400] stop and indicates that the recommended
+[00:03:19.760 --> 00:03:26.560] allocation is sensitive to the um
+[00:03:24.400 --> 00:03:28.640] estimation period. And additionally,
+[00:03:26.560 --> 00:03:30.319] these model returns do not establish
+[00:03:28.640 --> 00:03:32.959] compliance with Meridian's original
+[00:03:30.319 --> 00:03:35.280] inflation adjusted return objective. So
+[00:03:32.959 --> 00:03:37.120] therefore, I would not authorize a
+[00:03:35.280 --> 00:03:38.720] portfolio rebalance based on these
+[00:03:37.120 --> 00:03:41.120] results.
+[00:03:38.720 --> 00:03:44.159] So switching to
+[00:03:41.120 --> 00:03:46.000] the integrated decision page on my app.
+[00:03:44.159 --> 00:03:48.640] Um the purpose of integrating these two
+[00:03:46.000 --> 00:03:50.319] financial models is to prevent an
+[00:03:48.640 --> 00:03:52.560] attractive corporate valuation from
+[00:03:50.319 --> 00:03:56.080] automatically becoming a port portfolio
+[00:03:52.560 --> 00:03:58.159] investment. So the hypothetical
+[00:03:56.080 --> 00:04:01.439] um McDonald's allocation has a proposed
+[00:03:58.159 --> 00:04:04.799] maximum weight of 5% and would be funded
+[00:04:01.439 --> 00:04:08.879] by reducing the VT allocation.
+[00:04:04.799 --> 00:04:11.920] So um as a result the permitted um
+[00:04:08.879 --> 00:04:14.080] McDonald's allocation is exactly 0%.
+[00:04:11.920 --> 00:04:16.320] Even though or even when I tested a
+[00:04:14.080 --> 00:04:18.079] lower riskfree rates that increase
+[00:04:16.320 --> 00:04:21.120] conservative intrinsic value to
+[00:04:18.079 --> 00:04:23.759] approximately $270 the investment
+[00:04:21.120 --> 00:04:25.520] recommendation remained unchanged. And
+[00:04:23.759 --> 00:04:27.120] this kind of just demonstrates that
+[00:04:25.520 --> 00:04:29.440] improving one financial assumption is
+[00:04:27.120 --> 00:04:34.080] not enough to overcome the other
+[00:04:29.440 --> 00:04:38.639] unresolved risk risks of the project.
+[00:04:34.080 --> 00:04:42.400] So um lastly just coming over to this
+[00:04:38.639 --> 00:04:44.479] validation and sources page again um
+[00:04:42.400 --> 00:04:46.479] before reconsidering this investment I
+[00:04:44.479 --> 00:04:49.600] would require more reliable share count
+[00:04:46.479 --> 00:04:51.840] and debt value estimate estimates
+[00:04:49.600 --> 00:04:53.759] um an updated borrowing cost estimate
+[00:04:51.840 --> 00:04:55.840] and stronger evidence supporting the
+[00:04:53.759 --> 00:04:58.479] valuation assumptions.
+[00:04:55.840 --> 00:05:01.919] I would also require complete portfolio
+[00:04:58.479 --> 00:05:04.080] holdings, issuer exposure, liquidity,
+[00:05:01.919 --> 00:05:06.639] turnover, and transaction cost
+[00:05:04.080 --> 00:05:08.720] information. From a valuation
+[00:05:06.639 --> 00:05:11.840] perspective, holding other assumptions
+[00:05:08.720 --> 00:05:15.199] constant um conservative intrinsic value
+[00:05:11.840 --> 00:05:17.199] would need to reach approximately $221
+[00:05:15.199 --> 00:05:19.120] at the historical market price to
+[00:05:17.199 --> 00:05:21.759] satisfy the 20% margin of safety
+[00:05:19.120 --> 00:05:24.000] requirement.
+[00:05:21.759 --> 00:05:25.840] And just to finish things off, um my
+[00:05:24.000 --> 00:05:28.560] final request is for the committee to
+[00:05:25.840 --> 00:05:31.919] authorize continue research only with
+[00:05:28.560 --> 00:05:34.560] the Yeah. And I am not requesting
+[00:05:31.919 --> 00:05:37.199] approval to purchase McDonald's,
+[00:05:34.560 --> 00:05:40.560] initiate a pilot allocation or rebalance
+[00:05:37.199 --> 00:05:42.720] the existing portfolio. The app provides
+[00:05:40.560 --> 00:05:44.479] a useful framework for evaluating these
+[00:05:42.720 --> 00:05:46.080] decisions, but the remaining
+[00:05:44.479 --> 00:05:47.840] uncertainties prevent me from
+[00:05:46.080 --> 00:05:49.759] recommending recommending
+[00:05:47.840 --> 00:05:52.240] implementation.
+[00:05:49.759 --> 00:05:54.240] And my final recommendation is to defer
+[00:05:52.240 --> 00:05:56.880] the McDonald satellite and my system
+[00:05:54.240 --> 00:06:00.120] recommendation is to revise.
+[00:05:56.880 --> 00:06:00.120] Thank you.

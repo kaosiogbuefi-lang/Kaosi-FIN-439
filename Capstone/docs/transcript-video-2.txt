@@ -1,0 +1,187 @@
+Video 2 — YouTube caption transcript
+Lightly corrected terminology; timestamps and spoken content retained. Audio not independently verified.
+Verification note: automatic captions contain ambiguous numerical readings; consult the video audio and published financial baseline before treating them as exact.
+
+[00:00:02.639 --> 00:00:10.000] Hello. So this is video number two for
+[00:00:05.120 --> 00:00:13.440] the Capstone project. Um
+[00:00:10.000 --> 00:00:16.560] so again I use chat ChatGPT and Codex to
+[00:00:13.440 --> 00:00:19.199] assist with application do development
+[00:00:16.560 --> 00:00:22.080] financial analysis testing and
+[00:00:19.199 --> 00:00:24.400] documentation. I also use perdu jan ai
+[00:00:22.080 --> 00:00:26.880] studio and Google Gemini for financial
+[00:00:24.400 --> 00:00:28.800] disclosure analysis. I remains
+[00:00:26.880 --> 00:00:31.439] responsible for the analysis assumptions
+[00:00:28.800 --> 00:00:33.200] and financial decisions. The project is
+[00:00:31.439 --> 00:00:36.680] for educational purposes and is not
+[00:00:33.200 --> 00:00:36.680] investment advice.
+[00:00:37.440 --> 00:00:44.000] So um just showing uh my capstone folder
+[00:00:40.399 --> 00:00:45.920] with all my um files. So uh the
+[00:00:44.000 --> 00:00:51.039] application was built using Python and
+[00:00:45.920 --> 00:00:53.840] Streamlit. Um the source folder contains
+[00:00:51.039 --> 00:00:56.079] the corporate valuation engine
+[00:00:53.840 --> 00:00:59.920] um portfolio engine AI workflow and
+[00:00:56.079 --> 00:01:02.800] integration logic. The data folder
+[00:00:59.920 --> 00:01:07.360] contains financial inputs
+[00:01:02.800 --> 00:01:10.479] um and the output folder
+[00:01:07.360 --> 00:01:13.680] contains the executed financial results.
+[00:01:10.479 --> 00:01:17.520] The test folder contains
+[00:01:13.680 --> 00:01:22.840] and the test folder contains the
+[00:01:17.520 --> 00:01:22.840] um automated validation checks
+[00:01:23.200 --> 00:01:28.640] and then the README um provides
+[00:01:25.600 --> 00:01:31.360] instructions for installing
+[00:01:28.640 --> 00:01:34.640] and launching the application.
+[00:01:31.360 --> 00:01:37.600] And um yeah, this structure kind of
+[00:01:34.640 --> 00:01:39.680] allows someone to inspect the financial
+[00:01:37.600 --> 00:01:42.880] results without necessarily having to
+[00:01:39.680 --> 00:01:46.640] run the application themselves.
+[00:01:42.880 --> 00:01:48.720] So going back to the um to the app that
+[00:01:46.640 --> 00:01:53.680] was built
+[00:01:48.720 --> 00:01:55.840] um if it loads there we go um the
+[00:01:53.680 --> 00:01:58.960] corporate engine built on my discounted
+[00:01:55.840 --> 00:02:00.719] cash flow model from project one. So,
+[00:01:58.960 --> 00:02:03.759] one of the biggest improvements was
+[00:02:00.719 --> 00:02:06.560] calculating WACC using CAPM
+[00:02:03.759 --> 00:02:08.959] and um market value capital weights
+[00:02:06.560 --> 00:02:14.480] instead of relying on a fixed discount
+[00:02:08.959 --> 00:02:17.040] rate. So, the model uses a fixed um
+[00:02:14.480 --> 00:02:21.599] rate of 5%
+[00:02:17.040 --> 00:02:24.239] a beta of around 44 and an equity risk
+[00:02:21.599 --> 00:02:26.080] premium of 3.7%.
+[00:02:24.239 --> 00:02:29.280] And this produces a WACC of
+[00:02:26.080 --> 00:02:34.160] approximately 6%. I also corrected the
+[00:02:29.280 --> 00:02:35.920] valuation timing to account for the um
+[00:02:34.160 --> 00:02:41.519] for the remaining portion of the
+[00:02:35.920 --> 00:02:45.440] fiscal year and um treating that
+[00:02:41.519 --> 00:02:47.840] as a future cash flow. So the engine
+[00:02:45.440 --> 00:02:51.040] produces three valuation scenarios. The
+[00:02:47.840 --> 00:02:55.280] base value is around $33. The
+[00:02:51.040 --> 00:03:01.200] conservative value is um around $233 and
+[00:02:55.280 --> 00:03:03.680] the optimistic value is around $329.
+[00:03:01.200 --> 00:03:07.200] The application also includes um
+[00:03:03.680 --> 00:03:09.680] sensitivity analysis and safeguards
+[00:03:07.200 --> 00:03:11.440] against invalid assumptions such as
+[00:03:09.680 --> 00:03:13.519] terminal growth being greater than or
+[00:03:11.440 --> 00:03:15.440] equal to WACC.
+[00:03:13.519 --> 00:03:17.519] Um, one limitation is that the terminal
+[00:03:15.440 --> 00:03:19.680] value represents approximately 86% of
+[00:03:17.519 --> 00:03:21.920] conservative enterprise value, making
+[00:03:19.680 --> 00:03:25.280] the valuation particularly sensitive to
+[00:03:21.920 --> 00:03:27.040] long-term assumptions.
+[00:03:25.280 --> 00:03:29.360] So, moving over to this portfolio
+[00:03:27.040 --> 00:03:32.080] analysis section, um, the portfolio
+[00:03:29.360 --> 00:03:35.200] engine built on my investments
+[00:03:32.080 --> 00:03:41.440] application from project 2. It uses four
+[00:03:35.200 --> 00:03:43.680] ETFs, BIL, IEF, LQD, and VT. And the
+[00:03:41.440 --> 00:03:45.360] model compares a 16-month base
+[00:03:43.680 --> 00:03:48.879] estimation window with the trailing
+[00:03:45.360 --> 00:03:50.640] 36-month stress window. Um, an important
+[00:03:48.879 --> 00:03:53.120] data improvement was excluding
+[00:03:50.640 --> 00:03:55.280] incomplete October price observations
+[00:03:53.120 --> 00:03:59.840] and using only completed monthly
+[00:03:55.280 --> 00:04:05.040] returns. So the base allocation is 60%
+[00:03:59.840 --> 00:04:06.879] BIL, 40% VT. the stress allocation um
+[00:04:05.040 --> 00:04:08.879] increases
+[00:04:06.879 --> 00:04:13.120] BIL
+[00:04:08.879 --> 00:04:15.680] to 85% and reduces VT to 15%.
+[00:04:13.120 --> 00:04:17.600] The engine evaluates um expected
+[00:04:15.680 --> 00:04:19.919] returns, volatility, reserve
+[00:04:17.600 --> 00:04:21.519] requirements and transaction costs and
+[00:04:19.919 --> 00:04:23.360] it also examines whether a common
+[00:04:21.519 --> 00:04:24.960] allocation can satisfy the model
+[00:04:23.360 --> 00:04:27.600] constraints across both estimation
+[00:04:24.960 --> 00:04:29.120] windows. The 25 percentage point
+[00:04:27.600 --> 00:04:32.000] movement between the base and stress
+[00:04:29.120 --> 00:04:34.320] allocations triggers the system
+[00:04:32.000 --> 00:04:36.240] stability stop and this prevents the
+[00:04:34.320 --> 00:04:40.840] application from treating an unstable
+[00:04:36.240 --> 00:04:40.840] allocation as ready for implementation.
+[00:04:41.440 --> 00:04:47.040] So moving over to this AI scenario
+[00:04:43.520 --> 00:04:50.639] review section in my app. Um the um
+[00:04:47.040 --> 00:04:54.000] generative AI component is connected to
+[00:04:50.639 --> 00:04:56.240] um the corp valuation through a
+[00:04:54.000 --> 00:04:58.320] controlled scenario pathway. So the AI
+[00:04:56.240 --> 00:05:00.240] workflow validates the source cut off
+[00:04:58.320 --> 00:05:02.960] date and bounds, units and permitted
+[00:05:00.240 --> 00:05:05.759] assumptions before a proposed adjustment
+[00:05:02.960 --> 00:05:08.080] can be considered. So the original
+[00:05:05.759 --> 00:05:09.840] financial baseline is preserved and AI
+[00:05:08.080 --> 00:05:11.600] cannot independently change WACC
+[00:05:09.840 --> 00:05:13.199] portfolio constraints or investment
+[00:05:11.600 --> 00:05:16.479] eligibility.
+[00:05:13.199 --> 00:05:19.120] Um a hypothetical McDonald's investment
+[00:05:16.479 --> 00:05:22.479] would be funded by reducing the VT
+[00:05:19.120 --> 00:05:25.520] allocation but only if the corporate and
+[00:05:22.479 --> 00:05:27.440] portfolio requirements were satisfied.
+[00:05:25.520 --> 00:05:28.800] And I also tested a contradiction
+[00:05:27.440 --> 00:05:30.880] between the corporate evidence and
+[00:05:28.800 --> 00:05:32.639] portfolio analysis. So when the
+[00:05:30.880 --> 00:05:34.960] corporate evidence failed, the
+[00:05:32.639 --> 00:05:39.080] integration layer correctly enforced a
+[00:05:34.960 --> 00:05:39.080] 0% McDonald's allocation.
+[00:05:41.840 --> 00:05:48.080] So switching over to um again my AI
+[00:05:46.160 --> 00:05:50.560] validation
+[00:05:48.080 --> 00:05:54.000] documents.
+[00:05:50.560 --> 00:05:59.080] Um so the final recorded automated test
+[00:05:54.000 --> 00:05:59.080] run completed 53
+[00:05:59.120 --> 00:06:05.520] um 53 tests with zero failures, errors
+[00:06:02.800 --> 00:06:08.400] or skips. And these tests covered the
+[00:06:05.520 --> 00:06:10.639] financial calculations, invalid inputs,
+[00:06:08.400 --> 00:06:12.639] portfolio constraints, AI safeguards,
+[00:06:10.639 --> 00:06:14.400] integration behavior and application
+[00:06:12.639 --> 00:06:19.759] navigation.
+[00:06:14.400 --> 00:06:24.120] And for my um my locked changed-input test,
+[00:06:19.759 --> 00:06:24.120] I selected the risk-free
+[00:06:24.400 --> 00:06:29.120] I selected the re risk-free rate as the
+[00:06:27.120 --> 00:06:31.600] material input.
+[00:06:29.120 --> 00:06:35.039] Um the original rate was uh was around
+[00:06:31.600 --> 00:06:36.800] 5% and the hypothetical change rate was
+[00:06:35.039 --> 00:06:40.160] 4.5%.
+[00:06:36.800 --> 00:06:42.400] And my prediction was that the lower um
+[00:06:40.160 --> 00:06:44.800] I just go to my prediction here. Um my
+[00:06:42.400 --> 00:06:47.440] prediction was that the lower risk-free
+[00:06:44.800 --> 00:06:51.120] rate would reduce WACC um increase
+[00:06:47.440 --> 00:06:52.800] intrinsic value and improve
+[00:06:51.120 --> 00:06:54.720] um
+[00:06:52.800 --> 00:06:57.039] the margin of safety. However, I
+[00:06:54.720 --> 00:06:59.919] expected the final um investment
+[00:06:57.039 --> 00:07:01.520] recommendation to remain unchanged. So
+[00:06:59.919 --> 00:07:03.919] the prediction was committed to GitHub
+[00:07:01.520 --> 00:07:09.479] before the test was executed and the
+[00:07:03.919 --> 00:07:09.479] actual results showed that um
+[00:07:13.360 --> 00:07:22.880] sorry just lost my train of thought. Um
+[00:07:18.400 --> 00:07:26.240] the actual results showed that the WACC
+[00:07:22.880 --> 00:07:28.240] decreased from approximately
+[00:07:26.240 --> 00:07:30.319] 6
+[00:07:28.240 --> 00:07:33.759] around 6%
+[00:07:30.319 --> 00:07:35.520] to 5.6%.
+[00:07:33.759 --> 00:07:38.880] And
+[00:07:35.520 --> 00:07:43.120] um the conservative intrinsic value
+[00:07:38.880 --> 00:07:46.880] increased from $233 to $270 while the
+[00:07:43.120 --> 00:07:50.240] margin of safety improved from -10.2 20%
+[00:07:46.880 --> 00:07:51.919] to a positive 4.7%.
+[00:07:50.240 --> 00:07:54.479] So despite this improvement, the
+[00:07:51.919 --> 00:07:56.800] valuation still failed the proposed 20%
+[00:07:54.479 --> 00:07:58.319] margin of safety requirement and the
+[00:07:56.800 --> 00:08:01.319] corporate evidence remained
+[00:07:58.319 --> 00:08:01.319] insufficient.
+[00:08:02.879 --> 00:08:08.240] So going back to
+[00:08:05.680 --> 00:08:10.400] um my app
+[00:08:08.240 --> 00:08:13.039] in this validation and sources um
+[00:08:10.400 --> 00:08:15.440] section the application includes
+[00:08:13.039 --> 00:08:18.160] documented um financial sources,
+[00:08:15.440 --> 00:08:20.960] historical input dates, execute outputs
+[00:08:18.160 --> 00:08:22.960] and a frozen financial baseline. So the
+[00:08:20.960 --> 00:08:24.800] repository also includes the Python
+[00:08:22.960 --> 00:08:27.120] dependencies and instructions necessary
+[00:08:24.800 --> 00:08:28.879] to launch the app. However, passing
+[00:08:27.120 --> 00:08:30.879] automated tests does not mean every
+[00:08:28.879 --> 00:08:32.640] financial assumption has been verified.
+[00:08:30.879 --> 00:08:35.279] Several corporate inputs and rules
+[00:08:32.640 --> 00:08:38.080] mandate requirements remain unresolved
+[00:08:35.279 --> 00:08:40.959] and clean user reproduction has not yet
+[00:08:38.080 --> 00:08:43.839] been demonstrated. Overall, the project
+[00:08:40.959 --> 00:08:46.399] demonstrates how um corporate valuation,
+[00:08:43.839 --> 00:08:48.240] portfolio analysis, and controlled um
+[00:08:46.399 --> 00:08:51.680] generative AI can operate together
+[00:08:48.240 --> 00:08:54.920] within a single financial decision.
+[00:08:51.680 --> 00:08:54.920] Thank you.
