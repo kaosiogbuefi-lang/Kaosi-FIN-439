@@ -127,15 +127,45 @@ record](locked-changed-input-record-2026-12-10.md), [execution script](../src/lo
 The exact prompts, raw responses, model identifiers, timestamps, validation
 results, and pending human dispositions are preserved in the [initial record](../output/ai-actual-interaction-2026-12-08.json) and [corrective record](../output/ai-corrective-interaction-2026-12-08.json). The [December 9 correction evidence](../output/ai-proposal-review-and-correction-2026-12-09.md) summarizes the rejected filing interpretation and selected analyst stress. The AI workflow is implemented in [`src/ai/workflow.py`](../src/ai/workflow.py), especially `validate_ai_finding`, `human_review`, and `run_approved_ai_scenario`. A validated and explicitly approved scenario would call `run_corporate_valuation` through the separate AI scenario path and then rerun integration. The guards prevent AI from changing WACC, market price, evidence status, portfolio constraints, issuer limits, or mandate restrictions. No finding is automatically approved.
 
+### Independent Google Gemini comparison
+
+Google Gemini was accessed December 10, 2026 and given the same archived
+McDonald's Q2 2026 operating-margin disclosure. The specific model version was
+not recorded. The supplied conversation does not preserve the exact comparison
+prompt text separately, so I do not reconstruct it. The response was:
+
+> Based solely on the provided Q2 2026 Form 10-Q excerpt, the reported fact is limited to management’s qualitative expectation that the 2026 operating margin percent will be in the "mid-to-high 40% range." All specific point estimates—such as 44%, 45%, or 46%—are analyst assumptions, not reported figures.
+>
+> ### 1. Does the disclosure justify changing the operating margin to exactly 46%?
+>
+> No. The excerpt provides a qualitative band ("mid-to-high 40% range") rather than a point estimate or midpoint. Adjusting the model to exactly 46% introduces an unsupported analyst assumption of precision that is not stated in the filing. Furthermore, increasing the margin from 45% to 46% would make the valuation less conservative without specific quantitative backing from the text.
+>
+> ### 2. Does it support exactly 44% as a management-backed forecast?
+>
+> No. While 44% falls numerically within the broad 40%–49% decade, management did not provide 44% as a point forecast, nor did they define the exact numerical boundaries of "mid-to-high." Treating 44% as a "management-backed forecast" misattributes a specific analyst assumption to management.
+>
+> ### 3. How to incorporate this qualitative guidance into a conservative valuation
+>
+> To maintain analytical rigor while keeping reported facts distinct from modeling assumptions:
+>
+> * **Retain or bound the point estimate as an explicit assumption:** Keep the 45% operating margin (or select a lower bound within what you reasonably define as the lower end of "mid-to-high 40s," such as 45%–46%) and document it explicitly as an *analyst assumption* situated at the conservative end of management's qualitative range.
+> * **Run sensitivity analysis:** Because the filing provides a range rather than a single figure, evaluate how your Free Cash Flow to the Firm (FCFF) output changes across a plausible spectrum of that qualitative band (e.g., testing 45% as a conservative base case against 47% or 48% as upside cases) rather than relying on a single point estimate.
+> * **Check for definitional alignment:** Ensure your FCFF model's definition of operating margin (such as GAAP operating income divided by total revenue versus an adjusted metric) aligns with how management defines "operating margin percent" in the filing, without assuming unstated adjustments.
+
+This comparison supports rejecting both the original unsupported 46% interpretation
+and the corrective unsupported interpretation of 44% as management-backed. It is
+consistent with retaining 44% only as an analyst-defined downside stress, with
+later forecast years unchanged.
+
 ## 5. Reflection and limitations
 
 AI helped structure a useful filing review and exposed schema and unit errors
 that deterministic validation caught. Its weakness was financial interpretation:
 an exact number was inferred from qualitative guidance. Citation matching was
 necessary but not sufficient, so I kept human review and scenario separation.
-The retained records support comparison of the initial and corrective outputs;
-there is no evidence of a separate independent AI model comparison, so I do not
-claim one.
+The Google Gemini comparison provides an independent AI perspective supporting
+the rejection of unsupported point estimates and the analyst-only treatment of
+the 44% downside stress.
 
 The pinned runtime is Python 3.14.10 with Streamlit 1.66.0, pandas 3.0.6, and
 NumPy 2.5.4. The final run was manually executed in the working VS Code
